@@ -851,5 +851,15 @@
     "sides_included": [
       "Main Dish"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "meal": "BBQ Chicken",
+    "sides_included": [
+      "Main Dish",
+      "Noodles",
+      "Rice",
+      "Veggie"
+    ]
   }
 ]
