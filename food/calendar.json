@@ -861,5 +861,12 @@
       "Rice",
       "Veggie"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "meal": "Staples",
+    "sides_included": [
+      "Main Dish"
+    ]
   }
 ]
