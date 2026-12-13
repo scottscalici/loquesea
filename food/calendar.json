@@ -868,5 +868,15 @@
     "sides_included": [
       "Main Dish"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "meal": "Dumplings",
+    "sides_included": [
+      "Main Dish",
+      "Egg Rolls",
+      "Fried Rice",
+      "Miso Soup"
+    ]
   }
 ]
