@@ -2033,6 +2033,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001600019428"
     }
   },
+  "paprika": {
+    "kroger": {
+      "upc": "0001111011743",
+      "productId": "0001111011743",
+      "description": "Smart Way™ Ground Paprika",
+      "size": "2 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111011743"
+    }
+  },
   "parmesan cheese": {
     "kroger": {
       "upc": "0001111058033",
