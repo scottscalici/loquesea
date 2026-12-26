@@ -2267,6 +2267,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001111058716"
     }
   },
+  "pulled chicken": {
+    "kroger": {
+      "upc": "0001111069470",
+      "productId": "0001111069470",
+      "description": "Private Selection® Pulled Chicken Breast",
+      "size": "16 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111069470"
+    }
+  },
   "pulled pork": {
     "kroger": {
       "upc": "0001111070497",
