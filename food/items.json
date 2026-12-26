@@ -1066,6 +1066,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0003967737730"
     }
   },
+  "dried basil": {
+    "kroger": {
+      "upc": "0001111000296",
+      "productId": "0001111000296",
+      "description": "Kroger® Basil Leaves Shaker",
+      "size": "0.43 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111000296"
+    }
+  },
   "dried oregano": {
     "kroger": {
       "upc": "0001111011752",
