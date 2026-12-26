@@ -1293,6 +1293,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001111012981"
     }
   },
+  "garlic powder": {
+    "kroger": {
+      "upc": "0001111000295",
+      "productId": "0001111000295",
+      "description": "Kroger® Garlic Powder Shaker",
+      "size": "5.5 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111000295"
+    }
+  },
   "ginger": {
     "kroger": {
       "upc": "0007096900440",
