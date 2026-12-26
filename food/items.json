@@ -1446,6 +1446,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001111087220"
     }
   },
+  "green cabbage": {
+    "kroger": {
+      "upc": "0000000004069",
+      "productId": "0000000004069",
+      "description": "Green Cabbage",
+      "size": "1 lb",
+      "image": "https://www.kroger.com/product/images/medium/front/0000000004069"
+    }
+  },
   "green olives": {
     "kroger": {
       "upc": "0070581472112",
