@@ -1052,6 +1052,92 @@
     ]
   },
   {
+    "name": "Cajun Sausage Tortellini Skillet",
+    "video": "https://www.tiktok.com/t/ZPFqVtKU9/",
+    "link": "",
+    "tags": [
+      "Sausage",
+      "Pasta",
+      "Cajun",
+      "One-pot"
+    ],
+    "components": [
+      {
+        "name": "Main Dish",
+        "type": "main",
+        "ingredients": [
+          {
+            "amount": "1.5 lb",
+            "item": "smoked sausage",
+            "note": "halved and sliced"
+          },
+          {
+            "amount": "2",
+            "item": "red bell pepper",
+            "note": "chopped"
+          },
+          {
+            "amount": "2",
+            "item": "poblano pepper",
+            "note": "finely chopped"
+          },
+          {
+            "amount": "1 bunch",
+            "item": "green onion",
+            "note": "light and dark parts separated"
+          },
+          {
+            "amount": "3 packs (10 oz)",
+            "item": "tortellini",
+            "note": "refrigerated cheese"
+          },
+          {
+            "amount": "1.5 tsp",
+            "item": "cajun seasoning",
+            "note": "or to taste"
+          },
+          {
+            "amount": "0.75 tsp",
+            "item": "garlic powder"
+          },
+          {
+            "amount": "0.75 cup",
+            "item": "water"
+          },
+          {
+            "amount": "1.5 cups",
+            "item": "heavy cream"
+          },
+          {
+            "amount": "0.75 cup",
+            "item": "Parmesan cheese",
+            "note": "grated"
+          }
+        ]
+      },
+      {
+        "name": "Garlic Bread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "garlic bread"
+          }
+        ]
+      },
+      {
+        "name": "Side Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "salad kit"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Cajun Shrimp & Sausage Skillet",
     "video": "",
     "link": "https://thedomesticgeek.com/cajun-shrimp-sausage-skillet/",
