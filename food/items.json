@@ -538,6 +538,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001111011744"
     }
   },
+  "canned biscuits": {
+    "kroger": {
+      "upc": "0001800000260",
+      "productId": "0001800000260",
+      "description": "Pillsbury™ Grands!™ Flaky Layers Original Biscuits",
+      "size": "8 ct / 2.04 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001800000260"
+    }
+  },
   "canned black beans": {
     "kroger": {
       "upc": "0001111010647",
