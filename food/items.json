@@ -3165,6 +3165,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0007373100415"
     }
   },
+  "tuna": {
+    "kroger": {
+      "upc": "0001111089084",
+      "productId": "0001111089084",
+      "description": "Kroger® Wild Caught Chunk Light Tuna in Water",
+      "size": "5 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111089084"
+    }
+  },
   "tuna helper": {
     "kroger": {
       "upc": "0065272971058",
