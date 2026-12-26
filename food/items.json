@@ -2321,6 +2321,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0007102600031"
     }
   },
+  "poblano pepper": {
+    "kroger": {
+      "upc": "0000000004705",
+      "productId": "0000000004705",
+      "description": "Fresh Poblano Peppers",
+      "size": "1 lb",
+      "image": "https://www.kroger.com/product/images/medium/front/0000000004705"
+    }
+  },
   "pork chops": {
     "kroger": {
       "upc": "0001111064148",
