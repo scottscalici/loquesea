@@ -1084,6 +1084,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001111011752"
     }
   },
+  "dried parsley": {
+    "kroger": {
+      "upc": "0001111011740",
+      "productId": "0001111011740",
+      "description": "Smart Way™ Parsley Flakes",
+      "size": "0.5 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111011740"
+    }
+  },
   "dumplings": {
     "kroger": {
       "upc": "0080717654009",
