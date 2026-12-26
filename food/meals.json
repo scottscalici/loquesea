@@ -5845,6 +5845,101 @@
     ]
   },
   {
+    "name": "Stick of Butter Chicken and Rice",
+    "video": "https://www.tiktok.com/t/ZPFqVGxoP/",
+    "link": "",
+    "tags": [
+      "Chicken",
+      "Sheet pan",
+      "One-pot"
+    ],
+    "components": [
+      {
+        "name": "Main Dish",
+        "type": "main",
+        "ingredients": [
+          {
+            "amount": "2 cups",
+            "item": "long grain white rice"
+          },
+          {
+            "amount": "1 can",
+            "item": "condensed French onion soup"
+          },
+          {
+            "amount": "2 cans",
+            "item": "beef consomme"
+          },
+          {
+            "amount": "8 oz",
+            "item": "baby portobello mushrooms",
+            "note": "roughly chopped"
+          },
+          {
+            "amount": "1 cup",
+            "item": "Parmesan cheese",
+            "note": "or Pecorino Romano; divided"
+          },
+          {
+            "amount": "1 stick",
+            "item": "butter",
+            "note": "cut into 8 pieces"
+          },
+          {
+            "amount": "2 lb",
+            "item": "chicken thighs",
+            "note": "boneless skinless"
+          },
+          {
+            "amount": "1.25 tsp",
+            "item": "kosher salt"
+          },
+          {
+            "amount": "0.75 tsp",
+            "item": "black pepper"
+          },
+          {
+            "amount": "1 tsp",
+            "item": "garlic powder"
+          },
+          {
+            "amount": "1 tsp",
+            "item": "onion powder"
+          },
+          {
+            "amount": "1 tsp",
+            "item": "paprika"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "parsley",
+            "note": "optional"
+          }
+        ]
+      },
+      {
+        "name": "Green Beans",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "green beans"
+          }
+        ]
+      },
+      {
+        "name": "Side Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "salad kit"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Stuffed Peppers",
     "video": "",
     "link": "https://recipecenter.giantfood.com/recipes/231137/rice-and-ground-beef-stuffed-bell-peppers",
