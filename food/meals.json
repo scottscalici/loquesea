@@ -1101,12 +1101,9 @@
             "item": "garlic powder"
           },
           {
-            "amount": "0.75 cup",
-            "item": "water"
-          },
-          {
             "amount": "1.5 cups",
-            "item": "heavy cream"
+            "item": "heavy cream",
+            "note": "simmer with 0.75 cup water"
           },
           {
             "amount": "0.75 cup",
