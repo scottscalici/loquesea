@@ -888,6 +888,26 @@
             "item": "Parmesan cheese"
           }
         ]
+      },
+      {
+        "name": "Caesar Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "Caesar salad kit"
+          }
+        ]
+      },
+      {
+        "name": "Garlic Bread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "garlic bread"
+          }
+        ]
       }
     ]
   },
@@ -1198,6 +1218,30 @@
             "item": "southwestern ranch"
           }
         ]
+      },
+      {
+        "name": "Chips & Salsa",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "tortilla chips"
+          },
+          {
+            "amount": "1 jar",
+            "item": "salsa"
+          }
+        ]
+      },
+      {
+        "name": "Corn",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "frozen corn"
+          }
+        ]
       }
     ]
   },
@@ -1313,6 +1357,36 @@
             "item": "black pepper",
             "amount": "1 tbsp",
             "note": "lots, to taste"
+          }
+        ]
+      },
+      {
+        "name": "Green Beans",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "green beans"
+          }
+        ]
+      },
+      {
+        "name": "Dinner Rolls",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "dinner rolls"
+          }
+        ]
+      },
+      {
+        "name": "Applesauce",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 jar",
+            "item": "applesauce"
           }
         ]
       }
@@ -1454,6 +1528,16 @@
             "item": "salad"
           }
         ]
+      },
+      {
+        "name": "Garlic Bread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "garlic bread"
+          }
+        ]
       }
     ]
   },
@@ -1558,6 +1642,26 @@
             "item": "cream of chicken or celery soup"
           }
         ]
+      },
+      {
+        "name": "Green Beans",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "green beans"
+          }
+        ]
+      },
+      {
+        "name": "Applesauce",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 jar",
+            "item": "applesauce"
+          }
+        ]
       }
     ]
   },
@@ -1620,6 +1724,24 @@
           {
             "amount": "2 bags",
             "item": "frozen fries"
+          }
+        ]
+      },
+      {
+        "name": "Cucumber Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2",
+            "item": "cucumber"
+          },
+          {
+            "amount": "1",
+            "item": "red onion"
+          },
+          {
+            "amount": "0.5 cup",
+            "item": "Greek yogurt"
           }
         ]
       }
@@ -1953,6 +2075,16 @@
             "item": "frozen fries"
           }
         ]
+      },
+      {
+        "name": "Corn on the cob",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "6 ears",
+            "item": "corn on the cob"
+          }
+        ]
       }
     ]
   },
@@ -2070,6 +2202,16 @@
             "amount": "1 loaf"
           }
         ]
+      },
+      {
+        "name": "Side Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "salad kit"
+          }
+        ]
       }
     ]
   },
@@ -2181,6 +2323,26 @@
           {
             "amount": "1 can (28 oz)",
             "item": "Crushed Tomatoes"
+          }
+        ]
+      },
+      {
+        "name": "Fries",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "frozen fries"
+          }
+        ]
+      },
+      {
+        "name": "Side Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "salad kit"
           }
         ]
       }
@@ -2310,6 +2472,16 @@
             "item": "tortilla chips"
           }
         ]
+      },
+      {
+        "name": "Cornbread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 boxes",
+            "item": "cornbread"
+          }
+        ]
       }
     ]
   },
@@ -2355,6 +2527,16 @@
           {
             "amount": "2 cups",
             "item": "rice"
+          }
+        ]
+      },
+      {
+        "name": "Edamame",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "edamame"
           }
         ]
       }
@@ -2690,6 +2872,16 @@
           {
             "amount": "1 bag",
             "item": "salad"
+          }
+        ]
+      },
+      {
+        "name": "Garlic Bread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "garlic bread"
           }
         ]
       }
@@ -3358,6 +3550,16 @@
             "item": "frozen fries"
           }
         ]
+      },
+      {
+        "name": "Corn on the cob",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "6 ears",
+            "item": "corn on the cob"
+          }
+        ]
       }
     ]
   },
@@ -3533,6 +3735,26 @@
             "item": "Chicken"
           }
         ]
+      },
+      {
+        "name": "Broccoli",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "broccoli"
+          }
+        ]
+      },
+      {
+        "name": "Garlic Bread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "garlic bread"
+          }
+        ]
       }
     ]
   },
@@ -3569,6 +3791,36 @@
             "amount": "0.5 cup",
             "item": "Parmesan cheese",
             "note": "grated"
+          }
+        ]
+      },
+      {
+        "name": "Green Beans",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "green beans"
+          }
+        ]
+      },
+      {
+        "name": "Dinner Rolls",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "dinner rolls"
+          }
+        ]
+      },
+      {
+        "name": "Side Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "salad kit"
           }
         ]
       }
@@ -3852,6 +4104,26 @@
           {
             "amount": "1 tbsp",
             "item": "cajun seasoning"
+          }
+        ]
+      },
+      {
+        "name": "Caesar Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "Caesar salad kit"
+          }
+        ]
+      },
+      {
+        "name": "French Bread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 loaf",
+            "item": "French bread"
           }
         ]
       }
@@ -4218,6 +4490,36 @@
           {
             "amount": "2 packs",
             "item": "Slider buns"
+          }
+        ]
+      },
+      {
+        "name": "Mac & Cheese",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 boxes",
+            "item": "mac & cheese"
+          }
+        ]
+      },
+      {
+        "name": "Cole Slaw",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "cole slaw"
+          }
+        ]
+      },
+      {
+        "name": "Baked Beans",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 cans",
+            "item": "baked beans"
           }
         ]
       }
@@ -4688,6 +4990,36 @@
             "item": "Knorr cheddar broccoli sides"
           }
         ]
+      },
+      {
+        "name": "Green Beans",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "green beans"
+          }
+        ]
+      },
+      {
+        "name": "Cornbread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 boxes",
+            "item": "cornbread"
+          }
+        ]
+      },
+      {
+        "name": "Applesauce",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 jar",
+            "item": "applesauce"
+          }
+        ]
       }
     ]
   },
@@ -4842,6 +5174,16 @@
           {
             "amount": "1 stick",
             "item": "butter"
+          }
+        ]
+      },
+      {
+        "name": "French Bread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 loaf",
+            "item": "French bread"
           }
         ]
       }
@@ -5087,6 +5429,16 @@
             "item": "frozen fries"
           }
         ]
+      },
+      {
+        "name": "Corn on the cob",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "6 ears",
+            "item": "corn on the cob"
+          }
+        ]
       }
     ]
   },
@@ -5118,6 +5470,26 @@
           {
             "amount": "0.5 cup",
             "item": "southwestern ranch"
+          }
+        ]
+      },
+      {
+        "name": "Side Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "salad kit"
+          }
+        ]
+      },
+      {
+        "name": "Garlic Bread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "garlic bread"
           }
         ]
       }
@@ -5272,6 +5644,30 @@
             "item": "evaporated milk"
           }
         ]
+      },
+      {
+        "name": "Refried Beans",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 cans",
+            "item": "refried beans"
+          }
+        ]
+      },
+      {
+        "name": "Chips & Salsa",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "tortilla chips"
+          },
+          {
+            "amount": "1 jar",
+            "item": "salsa"
+          }
+        ]
       }
     ]
   },
@@ -5399,6 +5795,26 @@
           {
             "amount": "2 cups",
             "item": "shredded Italian cheese"
+          }
+        ]
+      },
+      {
+        "name": "Garlic Bread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "garlic bread"
+          }
+        ]
+      },
+      {
+        "name": "Caesar Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "Caesar salad kit"
           }
         ]
       }
@@ -5587,6 +6003,20 @@
             "item": "Taco sauce"
           }
         ]
+      },
+      {
+        "name": "Tortilla Chips & Queso",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "tortilla chips"
+          },
+          {
+            "amount": "1 jar",
+            "item": "queso"
+          }
+        ]
       }
     ]
   },
@@ -5713,6 +6143,26 @@
             "item": "jasmine rice"
           }
         ]
+      },
+      {
+        "name": "Egg Rolls",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 box",
+            "item": "egg rolls"
+          }
+        ]
+      },
+      {
+        "name": "Broccoli",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "broccoli"
+          }
+        ]
       }
     ]
   },
@@ -5772,6 +6222,16 @@
             "item": "butter"
           }
         ]
+      },
+      {
+        "name": "Apple Slices",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "apple slices"
+          }
+        ]
       }
     ]
   },
@@ -5803,6 +6263,36 @@
           {
             "amount": "4 tbsp",
             "item": "butter"
+          }
+        ]
+      },
+      {
+        "name": "Peas",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "peas"
+          }
+        ]
+      },
+      {
+        "name": "Dinner Rolls",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "dinner rolls"
+          }
+        ]
+      },
+      {
+        "name": "Cottage Cheese",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 tub",
+            "item": "cottage cheese"
           }
         ]
       }
