@@ -3301,5 +3301,14 @@
       "size": "8 oz",
       "image": "https://www.kroger.com/product/images/medium/front/0001111081237"
     }
+  },
+  "zesty italian dressing mix": {
+    "kroger": {
+      "upc": "0001111073544",
+      "productId": "0001111073544",
+      "description": "Kroger® Zesty Italian Salad Dressing and Marinade Mix Packet",
+      "size": "0.6 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111073544"
+    }
   }
 }
