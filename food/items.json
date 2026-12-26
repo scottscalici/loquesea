@@ -810,6 +810,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0007111719014"
     }
   },
+  "condensed french onion soup": {
+    "kroger": {
+      "upc": "0005100001177",
+      "productId": "0005100001177",
+      "description": "Campbell's Condensed French Onion Soup",
+      "size": "10.5 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0005100001177"
+    }
+  },
   "cooked chicken": {
     "kroger": {
       "upc": "0001111020791",
