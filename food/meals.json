@@ -13,48 +13,48 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "bulk hot sausage",
-            "amount": "1 pound"
+            "amount": "1 lb",
+            "item": "bulk hot sausage"
           },
           {
-            "item": "onion",
-            "amount": "1"
+            "amount": "1",
+            "item": "onion"
           },
           {
-            "item": "red bell pepper",
-            "amount": "1"
+            "amount": "1",
+            "item": "red bell pepper"
           },
           {
-            "item": "kosher salt",
-            "amount": "1 tsp"
+            "amount": "1 tsp",
+            "item": "kosher salt"
           },
           {
-            "item": "baked beans",
-            "amount": "2 cans"
+            "amount": "2 cans",
+            "item": "baked beans"
           },
           {
-            "item": "apple pie filling",
-            "amount": "1 can"
+            "amount": "1 can",
+            "item": "apple pie filling"
           },
           {
-            "item": "barbecue sauce",
-            "amount": "1 cup"
+            "amount": "1 cup",
+            "item": "barbecue sauce"
           },
           {
-            "item": "yellow mustard",
-            "amount": "1 tablespoon"
+            "amount": "1 tbsp",
+            "item": "yellow mustard"
           },
           {
-            "item": "Worcestershire sauce",
-            "amount": "1 tablespoon"
+            "amount": "1 tbsp",
+            "item": "Worcestershire sauce"
           },
           {
-            "item": "hot sauce",
-            "amount": "1 teaspoon"
+            "amount": "1 tsp",
+            "item": "hot sauce"
           },
           {
-            "item": "barbecue rub seasoning",
-            "amount": "2 teaspoons"
+            "amount": "2 tsp",
+            "item": "barbecue rub seasoning"
           }
         ]
       }
@@ -74,10 +74,32 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "chicken breasts"
           },
           {
+            "amount": "2 lb",
             "item": "petite potatoes"
+          },
+          {
+            "amount": "0.5 cup",
+            "item": "balsamic vinegar"
+          },
+          {
+            "amount": "3 tbsp",
+            "item": "honey"
+          },
+          {
+            "amount": "3 tbsp",
+            "item": "olive oil"
+          },
+          {
+            "amount": "4 cloves",
+            "item": "garlic"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "Italian seasoning"
           }
         ]
       },
@@ -86,6 +108,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "green beans"
           }
         ]
@@ -106,21 +129,27 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "chicken"
           },
           {
+            "amount": "1 cup",
             "item": "ketchup"
           },
           {
+            "amount": "2 tbsp",
             "item": "Worcestershire"
           },
           {
+            "amount": "0.5 cup",
             "item": "brown sugar"
           },
           {
+            "amount": "1 tbsp",
             "item": "chili powder"
           },
           {
+            "amount": "1 tsp",
             "item": "curry powder"
           }
         ]
@@ -130,6 +159,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "noodles"
           }
         ]
@@ -139,6 +169,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "rice"
           }
         ]
@@ -148,6 +179,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "veggies"
           }
         ]
@@ -158,17 +190,42 @@
     "name": "Beef Sirloin and Broccoli",
     "video": "https://youtube.com/shorts/C00s2Cdc4sI?si=i2bEYPkgd9T0c82h",
     "link": "",
-    "tags": [],
+    "tags": [
+      "Beef",
+      "Chinese"
+    ],
     "components": [
       {
         "name": "Main Dish",
         "type": "main",
         "ingredients": [
           {
-            "item": "flank steak"
+            "amount": "2.5 lb",
+            "item": "sirloin steak"
           },
           {
+            "amount": "2 heads",
             "item": "broccoli"
+          },
+          {
+            "amount": "0.5 cup",
+            "item": "soy sauce"
+          },
+          {
+            "amount": "3 tbsp",
+            "item": "brown sugar"
+          },
+          {
+            "amount": "4 cloves",
+            "item": "garlic"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "cornstarch"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "sesame oil"
           }
         ]
       },
@@ -177,6 +234,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "6 ears",
             "item": "corn on the cob"
           }
         ]
@@ -186,6 +244,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "seaweed crisps"
           }
         ]
@@ -207,40 +266,52 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2.5 lb",
             "item": "flank steak",
             "note": "or sirloin, sliced"
           },
           {
+            "amount": "0.5 cup",
             "item": "soy sauce"
           },
           {
+            "amount": "2 tbsp",
             "item": "cornstarch"
           },
           {
+            "amount": "4 cloves",
             "item": "garlic"
           },
           {
+            "amount": "1 tbsp",
             "item": "ginger"
           },
           {
+            "amount": "2",
             "item": "bell peppers"
           },
           {
+            "amount": "1 head",
             "item": "broccoli"
           },
           {
+            "amount": "2",
             "item": "carrots"
           },
           {
+            "amount": "3 tbsp",
             "item": "oyster sauce"
           },
           {
+            "amount": "3 tbsp",
             "item": "hoisin sauce"
           },
           {
+            "amount": "1 tbsp",
             "item": "sesame oil"
           },
           {
+            "amount": "2 tbsp",
             "item": "brown sugar"
           }
         ]
@@ -250,6 +321,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "jasmine rice"
           }
         ]
@@ -259,6 +331,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "stir fry noodles"
           }
         ]
@@ -279,14 +352,13 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "beef tips",
             "note": "chuck roast or stew beef"
           },
           {
+            "amount": "2 packets",
             "item": "onion soup mix"
-          },
-          {
-            "item": "broccoli"
           }
         ]
       },
@@ -295,6 +367,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "mashed potatoes"
           }
         ]
@@ -304,6 +377,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "broccoli"
           }
         ]
@@ -313,6 +387,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "egg noodles"
           }
         ]
@@ -333,12 +408,15 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "beef stew meat"
           },
           {
+            "amount": "2 cups",
             "item": "beef broth"
           },
           {
+            "amount": "2 packets",
             "item": "gravy packs"
           }
         ]
@@ -348,6 +426,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "green beans"
           }
         ]
@@ -357,6 +436,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 boxes",
             "item": "mac & cheese"
           }
         ]
@@ -366,6 +446,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "5 lb",
             "item": "potatoes"
           }
         ]
@@ -386,18 +467,23 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "flour tortillas"
           },
           {
+            "amount": "2 cans",
             "item": "canned black beans"
           },
           {
+            "amount": "1 can",
             "item": "canned corn"
           },
           {
+            "amount": "2 bags",
             "item": "shredded Mexican cheese"
           },
           {
+            "amount": "1 jar",
             "item": "salsa"
           }
         ]
@@ -407,6 +493,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 container",
             "item": "guacamole"
           }
         ]
@@ -416,6 +503,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 pouches",
             "item": "microwave Spanish rice pouch"
           }
         ]
@@ -436,21 +524,27 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1 loaf",
             "item": "bread"
           },
           {
+            "amount": "2 lb",
             "item": "bacon"
           },
           {
+            "amount": "1 head",
             "item": "lettuce"
           },
           {
+            "amount": "3",
             "item": "tomatoes"
           },
           {
+            "amount": "1 jar",
             "item": "mayo"
           },
           {
+            "amount": "1 pack",
             "item": "American cheese"
           }
         ]
@@ -460,27 +554,35 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "3",
             "item": "cucumber"
           },
           {
+            "amount": "8 oz",
             "item": "crab"
           },
           {
+            "amount": "1 pack",
             "item": "seaweed"
           },
           {
+            "amount": "2",
             "item": "avocado"
           },
           {
+            "amount": "1 tub",
             "item": "whipped cream cheese"
           },
           {
+            "amount": "1 tbsp",
             "item": "sesame seeds"
           },
           {
+            "amount": "2 tbsp",
             "item": "soy sauce"
           },
           {
+            "amount": "0.5 tsp",
             "item": "MSG"
           }
         ]
@@ -490,6 +592,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cans",
             "item": "baked beans"
           }
         ]
@@ -510,22 +613,24 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "tortillas"
           },
           {
+            "amount": "2 lb",
             "item": "bacon"
           },
           {
+            "amount": "1 head",
             "item": "lettuce"
           },
           {
+            "amount": "3",
             "item": "tomatoes"
           },
           {
+            "amount": "1 jar",
             "item": "mayo"
-          },
-          {
-            "item": "kettle chips"
           }
         ]
       },
@@ -534,6 +639,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "kettle chips"
           }
         ]
@@ -543,6 +649,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 jar",
             "item": "pickle spears"
           }
         ]
@@ -563,9 +670,11 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "brats"
           },
           {
+            "amount": "2 packs",
             "item": "hoagie rolls"
           }
         ]
@@ -575,6 +684,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "pretzels"
           }
         ]
@@ -584,6 +694,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "green beans"
           }
         ]
@@ -593,6 +704,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cans",
             "item": "baked beans"
           }
         ]
@@ -611,17 +723,32 @@
       {
         "name": "Main Dish",
         "type": "main",
-        "ingredients": []
+        "ingredients": [
+          {
+            "amount": "1 bottle",
+            "item": "maple syrup"
+          }
+        ]
       },
       {
         "name": "French Toast",
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 loaf",
             "item": "Texas toast"
           },
           {
+            "amount": "6",
             "item": "eggs"
+          },
+          {
+            "amount": "1 cup",
+            "item": "milk"
+          },
+          {
+            "amount": "1 tsp",
+            "item": "cinnamon"
           }
         ]
       },
@@ -630,9 +757,11 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 lb",
             "item": "bacon"
           },
           {
+            "amount": "1 pack",
             "item": "sausage"
           }
         ]
@@ -642,6 +771,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "8",
             "item": "eggs"
           }
         ]
@@ -660,19 +790,27 @@
       {
         "name": "Main Dish",
         "type": "main",
-        "ingredients": []
+        "ingredients": [
+          {
+            "amount": "1 bottle",
+            "item": "maple syrup"
+          }
+        ]
       },
       {
         "name": "Pancakes",
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 box",
             "item": "pancake mix"
           },
           {
+            "amount": "1 pint",
             "item": "blueberries"
           },
           {
+            "amount": "1 bag",
             "item": "chocolate chips"
           }
         ]
@@ -682,9 +820,11 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 lb",
             "item": "bacon"
           },
           {
+            "amount": "1 pack",
             "item": "sausage"
           }
         ]
@@ -694,6 +834,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "8",
             "item": "eggs"
           }
         ]
@@ -715,13 +856,36 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "penne"
           },
           {
+            "amount": "2.5 lb",
             "item": "chicken"
           },
           {
+            "amount": "2 pints",
             "item": "cherry tomatoes"
+          },
+          {
+            "amount": "4 cloves",
+            "item": "garlic"
+          },
+          {
+            "amount": "1 bunch",
+            "item": "basil"
+          },
+          {
+            "amount": "3 tbsp",
+            "item": "olive oil"
+          },
+          {
+            "amount": "2 tbsp",
+            "item": "balsamic glaze"
+          },
+          {
+            "amount": "1 cup",
+            "item": "Parmesan cheese"
           }
         ]
       }
@@ -740,52 +904,58 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2.5 lb",
             "item": "burger patties"
           },
           {
-            "item": "hot dogs"
-          },
-          {
-            "item": "buns"
-          },
-          {
-            "item": "burger sauce"
-          },
-          {
-            "item": "pickles"
-          },
-          {
-            "item": "onions"
-          },
-          {
-            "item": "tomatoes"
-          },
-          {
-            "item": "lettuce"
-          },
-          {
-            "item": "corn or green beans"
-          },
-          {
-            "item": "frozen fries or onion rings"
-          },
-          {
+            "amount": "2 packs",
             "item": "hamburger buns"
           },
           {
-            "item": "hot dog buns"
+            "amount": "0.5 cup",
+            "item": "burger sauce"
+          },
+          {
+            "amount": "1 jar",
+            "item": "pickles"
+          },
+          {
+            "amount": "1",
+            "item": "onions"
+          },
+          {
+            "amount": "2",
+            "item": "tomatoes"
+          },
+          {
+            "amount": "1 head",
+            "item": "lettuce"
+          },
+          {
+            "amount": "1 pack",
+            "item": "American cheese"
           }
         ]
       },
       {
         "name": "Green Beans or Corn",
         "type": "side",
-        "ingredients": []
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "frozen corn or green beans"
+          }
+        ]
       },
       {
         "name": "Onion Rings or Fries",
         "type": "side",
-        "ingredients": []
+        "ingredients": [
+          {
+            "amount": "2 bags",
+            "item": "frozen fries or onion rings"
+          }
+        ]
       }
     ]
   },
@@ -802,30 +972,39 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "burger patties"
           },
           {
+            "amount": "1 pack",
             "item": "hot dogs"
           },
           {
+            "amount": "0.5 cup",
             "item": "burger sauce"
           },
           {
+            "amount": "1 jar",
             "item": "pickles"
           },
           {
+            "amount": "1",
             "item": "onions"
           },
           {
+            "amount": "2",
             "item": "tomatoes"
           },
           {
+            "amount": "1 head",
             "item": "lettuce"
           },
           {
+            "amount": "1 pack",
             "item": "hamburger buns"
           },
           {
+            "amount": "1 pack",
             "item": "hot dog buns"
           }
         ]
@@ -835,6 +1014,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "6 ears",
             "item": "corn"
           }
         ]
@@ -844,6 +1024,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen fries"
           }
         ]
@@ -867,19 +1048,24 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "smoked sausage"
           },
           {
+            "amount": "2 lb",
             "item": "peeled shrimp"
           },
           {
+            "amount": "1 bag",
             "item": "peppers and onions",
             "note": "diced"
           },
           {
+            "amount": "3 stalks",
             "item": "celery"
           },
           {
+            "amount": "2 tbsp",
             "item": "cajun seasoning"
           }
         ]
@@ -889,6 +1075,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "rice"
           }
         ]
@@ -898,6 +1085,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 boxes",
             "item": "cornbread"
           }
         ]
@@ -919,26 +1107,29 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "Hawaiian rolls"
           },
           {
+            "amount": "2.5 lb",
             "item": "ground beef"
           },
           {
+            "amount": "1 pack",
             "item": "American and Colby jack slices"
           },
           {
+            "amount": "0.5 cup",
             "item": "burger sauce"
           },
           {
+            "amount": "1 tbsp",
             "item": "sesame seeds"
           },
           {
+            "amount": "1",
             "item": "onions",
             "note": "chopped"
-          },
-          {
-            "item": "asparagus"
           }
         ]
       },
@@ -947,6 +1138,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen fries"
           }
         ]
@@ -956,6 +1148,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bunches",
             "item": "asparagus"
           }
         ]
@@ -976,25 +1169,32 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2.5 lb",
             "item": "cubed chicken",
             "note": "or ground"
           },
           {
+            "amount": "1 can",
             "item": "Rotel tomatoes"
           },
           {
+            "amount": "1 can",
             "item": "tomato sauce"
           },
           {
+            "amount": "3 cups",
             "item": "chicken broth"
           },
           {
+            "amount": "1.5 cups",
             "item": "rice"
           },
           {
+            "amount": "2 cups",
             "item": "shredded cheese"
           },
           {
+            "amount": "0.5 cup",
             "item": "southwestern ranch"
           }
         ]
@@ -1015,36 +1215,47 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "ground turkey"
           },
           {
+            "amount": "1",
             "item": "onions"
           },
           {
+            "amount": "2 packets",
             "item": "taco seasoning"
           },
           {
+            "amount": "1 can",
             "item": "Rotel tomatoes"
           },
           {
+            "amount": "1 can",
             "item": "tomato sauce"
           },
           {
+            "amount": "3 cups",
             "item": "beef broth"
           },
           {
+            "amount": "1.5 cups",
             "item": "long grain white rice"
           },
           {
+            "amount": "2 cups",
             "item": "shredded cheddar"
           },
           {
+            "amount": "1 pack",
             "item": "large flour tortillas"
           },
           {
+            "amount": "1 tub",
             "item": "sour cream"
           },
           {
+            "amount": "1 container",
             "item": "guacamole"
           }
         ]
@@ -1054,6 +1265,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "tortilla chips"
           }
         ]
@@ -1075,12 +1287,15 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2.5 lb",
             "item": "chicken"
           },
           {
+            "amount": "1.5 lb",
             "item": "fettuccine"
           },
           {
+            "amount": "2 jars",
             "item": "alfredo sauce",
             "note": "or heavy cream"
           }
@@ -1091,6 +1306,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "garlic bread"
           }
         ]
@@ -1100,6 +1316,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad kit"
           }
         ]
@@ -1109,6 +1326,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bunches",
             "item": "asparagus"
           }
         ]
@@ -1119,16 +1337,22 @@
     "name": "Chicken and Pasta w/Arrabbiata Sauce",
     "video": "",
     "link": "",
-    "tags": [],
+    "tags": [
+      "Chicken",
+      "Pasta",
+      "Italian"
+    ],
     "components": [
       {
         "name": "Main Dish",
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "pasta"
           },
           {
+            "amount": "2 jars",
             "item": "arrabbiata sauce"
           }
         ]
@@ -1138,6 +1362,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "grilled chicken strips",
             "note": "cooked"
           }
@@ -1148,6 +1373,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "spinach"
           }
         ]
@@ -1168,8 +1394,8 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "Birds Eye Voila Chicken Bacon Ranch",
-            "amount": "1 bag (42 oz)"
+            "amount": "1 bag (42 oz)",
+            "item": "Birds Eye Voila Chicken Bacon Ranch"
           }
         ]
       },
@@ -1178,6 +1404,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad"
           }
         ]
@@ -1199,22 +1426,28 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1",
             "item": "rotisserie chicken",
             "note": "or deli chicken"
           },
           {
+            "amount": "1 pack",
             "item": "precooked bacon"
           },
           {
+            "amount": "1 bottle",
             "item": "ranch dressing"
           },
           {
+            "amount": "1 bag",
             "item": "shredded lettuce"
           },
           {
+            "amount": "2 cups",
             "item": "shredded cheddar"
           },
           {
+            "amount": "1 pack",
             "item": "large flour tortillas"
           }
         ]
@@ -1224,6 +1457,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "grapes or apple slices"
           }
         ]
@@ -1233,6 +1467,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "potato chips"
           }
         ]
@@ -1253,21 +1488,27 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1 stick",
             "item": "butter"
           },
           {
+            "amount": "4 cups",
             "item": "Cooked chicken"
           },
           {
+            "amount": "1 bag",
             "item": "peas and carrots"
           },
           {
+            "amount": "1 box",
             "item": "Red Lobster biscuit mix"
           },
           {
+            "amount": "2 cups",
             "item": "chicken broth"
           },
           {
+            "amount": "1 can",
             "item": "cream of chicken or celery soup"
           }
         ]
@@ -1288,29 +1529,41 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "chicken thighs",
             "note": "or breasts"
           },
           {
+            "amount": "1 cup",
             "item": "Greek yogurt"
           },
           {
+            "amount": "1 tbsp",
             "item": "garlic paste"
           },
           {
+            "amount": "1 tbsp",
             "item": "Dijon mustard"
           },
           {
+            "amount": "3 tbsp",
             "item": "lemon juice"
           },
           {
+            "amount": "1 tub",
             "item": "tzatziki"
           },
           {
+            "amount": "2 packs",
             "item": "pita"
           },
           {
+            "amount": "2",
             "item": "tomatoes"
+          },
+          {
+            "amount": "1",
+            "item": "red onion"
           }
         ]
       },
@@ -1319,6 +1572,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen fries"
           }
         ]
@@ -1339,15 +1593,19 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "chicken"
           },
           {
+            "amount": "2 jars",
             "item": "marinara sauce"
           },
           {
+            "amount": "2 packs",
             "item": "rolls"
           },
           {
+            "amount": "1 pack",
             "item": "provolone"
           }
         ]
@@ -1357,6 +1615,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "noodles"
           }
         ]
@@ -1366,6 +1625,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "green beans"
           }
         ]
@@ -1379,7 +1639,7 @@
     "tags": [
       "Chicken",
       "Healthy",
-      "One Pot"
+      "One-pot"
     ],
     "components": [
       {
@@ -1387,49 +1647,51 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "potato gnocchi",
-            "amount": "1 pack"
+            "amount": "2 packs",
+            "item": "potato gnocchi"
           },
           {
-            "item": "chicken breast",
-            "amount": "1"
+            "amount": "2.5 lb",
+            "item": "chicken breast"
           },
           {
-            "item": "reduced-fat green pesto",
-            "amount": "1 jar"
+            "amount": "1 jar",
+            "item": "reduced-fat green pesto"
           },
           {
-            "item": "red onion",
-            "amount": "1"
+            "amount": "1",
+            "item": "red onion"
           },
           {
-            "item": "green pepper",
-            "amount": "1"
+            "amount": "1",
+            "item": "green pepper"
           },
           {
-            "item": "peas",
-            "amount": "1"
+            "amount": "1 cup",
+            "item": "peas"
           },
           {
-            "item": "sundried tomatoes",
-            "amount": "1 jar"
+            "amount": "1 jar",
+            "item": "sundried tomatoes"
           },
           {
-            "item": "baby spinach",
-            "amount": "1 bag"
+            "amount": "1 bag",
+            "item": "baby spinach"
           },
           {
-            "item": "chicken stock",
-            "amount": "1"
+            "amount": "1 cup",
+            "item": "chicken stock"
           },
           {
-            "item": "fat-free Greek yogurt",
-            "amount": "1"
+            "amount": "1 cup",
+            "item": "fat-free Greek yogurt"
           },
           {
+            "amount": "3 cloves",
             "item": "garlic"
           },
           {
+            "amount": "2 cups",
             "item": "light mozzarella"
           }
         ]
@@ -1439,6 +1701,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad kit"
           }
         ]
@@ -1448,6 +1711,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "dinner rolls"
           }
         ]
@@ -1469,12 +1733,15 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen meatballs"
           },
           {
+            "amount": "1 jar",
             "item": "grape jelly"
           },
           {
+            "amount": "1 bottle",
             "item": "BBQ sauce"
           }
         ]
@@ -1484,6 +1751,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "mashed potatoes"
           }
         ]
@@ -1493,6 +1761,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "corn"
           }
         ]
@@ -1502,6 +1771,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "egg noodles"
           }
         ]
@@ -1523,39 +1793,51 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1",
             "item": "onions"
           },
           {
+            "amount": "2",
             "item": "bell peppers"
           },
           {
+            "amount": "1 bag",
             "item": "baby carrots"
           },
           {
+            "amount": "1.5 lb",
             "item": "petite potatoes"
           },
           {
+            "amount": "3 lb",
             "item": "chicken breasts"
           },
           {
+            "amount": "2 tbsp",
             "item": "soy sauce"
           },
           {
+            "amount": "3 tbsp",
             "item": "red curry paste"
           },
           {
+            "amount": "1 tbsp",
             "item": "curry powder"
           },
           {
+            "amount": "1 tbsp",
             "item": "brown sugar"
           },
           {
+            "amount": "1 tsp",
             "item": "ground ginger"
           },
           {
+            "amount": "1 tsp",
             "item": "turmeric"
           },
           {
+            "amount": "2 cans",
             "item": "coconut milk"
           }
         ]
@@ -1565,6 +1847,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "jasmine rice"
           }
         ]
@@ -1574,6 +1857,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "naan"
           }
         ]
@@ -1593,18 +1877,23 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "hot dogs"
           },
           {
+            "amount": "1 jar",
             "item": "mayo"
           },
           {
+            "amount": "3",
             "item": "avocado"
           },
           {
+            "amount": "3",
             "item": "diced tomatoes"
           },
           {
+            "amount": "2 packs",
             "item": "buns"
           }
         ]
@@ -1614,6 +1903,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen fries"
           }
         ]
@@ -1635,21 +1925,27 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "chicken breasts"
           },
           {
+            "amount": "1 jar",
             "item": "BW Parmesan garlic sauce"
           },
           {
+            "amount": "1 jar",
             "item": "alfredo sauce"
           },
           {
+            "amount": "2 cups",
             "item": "shredded cheese"
           },
           {
+            "amount": "1.5 lb",
             "item": "spaghetti"
           },
           {
+            "amount": "1 bag",
             "item": "bacon topping"
           }
         ]
@@ -1659,6 +1955,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "garlic bread"
           }
         ]
@@ -1668,6 +1965,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "Caesar salad kit"
           }
         ]
@@ -1680,7 +1978,7 @@
     "link": "https://easyfamilyrecipes.com/slow-cooker-sausage-and-peppers/",
     "tags": [
       "Sausage",
-      "Crockpot"
+      "Slow cooker"
     ],
     "components": [
       {
@@ -1688,37 +1986,38 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "Peppers and onions",
-            "amount": "1"
+            "amount": "1 bag",
+            "item": "Peppers and onions"
           },
           {
-            "item": "mild Italian sausage links ((about 8))",
-            "amount": "2 pounds"
+            "amount": "3 lb",
+            "item": "mild Italian sausage links",
+            "note": "about 12"
           },
           {
-            "item": "balsamic vinegar",
-            "amount": "1 tablespoon"
+            "amount": "1 tbsp",
+            "item": "balsamic vinegar"
           },
           {
-            "item": "garlic",
             "amount": "4 cloves",
+            "item": "garlic",
             "note": "minced"
           },
           {
-            "item": "Italian seasoning",
-            "amount": "1 tablespoon"
+            "amount": "1 tbsp",
+            "item": "Italian seasoning"
           },
           {
-            "item": "dried oregano",
-            "amount": "1 teaspoon"
+            "amount": "1 tsp",
+            "item": "dried oregano"
           },
           {
-            "item": "Sausage Roll",
-            "amount": "1 pack"
+            "amount": "2 packs",
+            "item": "Sausage Roll"
           },
           {
-            "item": "Crushed Tomatoes",
-            "amount": "1 28 oz can"
+            "amount": "1 can (28 oz)",
+            "item": "Crushed Tomatoes"
           }
         ]
       }
@@ -1739,40 +2038,40 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "Ground beef",
-            "amount": "1 lb"
+            "amount": "1.5 lb",
+            "item": "Ground beef"
           },
           {
-            "item": "Andouille sausage",
-            "amount": "1"
+            "amount": "1 pack",
+            "item": "Andouille sausage"
           },
           {
-            "item": "Spaghetti noodles",
-            "amount": "1"
+            "amount": "1.5 lb",
+            "item": "Spaghetti noodles"
           },
           {
-            "item": "Beef broth",
-            "amount": "4 cups"
+            "amount": "5 cups",
+            "item": "Beef broth"
           },
           {
-            "item": "Tomato paste",
-            "amount": "1 can"
+            "amount": "1 can",
+            "item": "Tomato paste"
           },
           {
-            "item": "All-purpose flour",
-            "amount": "4 Tbsp"
+            "amount": "4 tbsp",
+            "item": "All-purpose flour"
           },
           {
-            "item": "Bell peppers & onion",
-            "amount": "1 bag"
+            "amount": "1 bag",
+            "item": "Bell peppers & onion"
           },
           {
-            "item": "Cajun seasoning",
-            "amount": "2 tsp"
+            "amount": "2 tsp",
+            "item": "Cajun seasoning"
           },
           {
-            "item": "Worcestershire sauce",
-            "amount": "1 tbsp"
+            "amount": "1 tbsp",
+            "item": "Worcestershire sauce"
           }
         ]
       },
@@ -1781,6 +2080,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "garlic bread"
           }
         ]
@@ -1802,24 +2102,30 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1",
             "item": "rotisserie chicken",
             "note": "shredded"
           },
           {
+            "amount": "2 cans",
             "item": "canned black beans",
             "note": "rinsed"
           },
           {
+            "amount": "2 cans",
             "item": "canned corn",
             "note": "drained"
           },
           {
+            "amount": "2 cans",
             "item": "Rotel tomatoes"
           },
           {
+            "amount": "6 cups",
             "item": "chicken broth"
           },
           {
+            "amount": "2 packets",
             "item": "taco seasoning"
           }
         ]
@@ -1829,12 +2135,15 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 tub",
             "item": "sour cream"
           },
           {
+            "amount": "2 cups",
             "item": "shredded cheese"
           },
           {
+            "amount": "1 bag",
             "item": "tortilla chips"
           }
         ]
@@ -1855,18 +2164,23 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 cans",
             "item": "coconut milk"
           },
           {
+            "amount": "3 tbsp",
             "item": "red curry paste"
           },
           {
+            "amount": "2 tbsp",
             "item": "oyster sauce"
           },
           {
+            "amount": "2 bags",
             "item": "frozen dumplings"
           },
           {
+            "amount": "1 lb",
             "item": "bok choy"
           }
         ]
@@ -1876,6 +2190,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "rice"
           }
         ]
@@ -1896,30 +2211,39 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "ground pork"
           },
           {
+            "amount": "1 bunch",
             "item": "green onion"
           },
           {
+            "amount": "3 tbsp",
             "item": "oyster sauce"
           },
           {
+            "amount": "2 tbsp",
             "item": "chili oil"
           },
           {
+            "amount": "1 head",
             "item": "chopped cabbage (Napa)"
           },
           {
+            "amount": "1 tbsp",
             "item": "sesame oil"
           },
           {
+            "amount": "3 tbsp",
             "item": "hoisin sauce"
           },
           {
+            "amount": "2 packs",
             "item": "wonton wrappers"
           },
           {
+            "amount": "2 tbsp",
             "item": "mirin",
             "note": "or rice vinegar"
           }
@@ -1930,6 +2254,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "green beans"
           }
         ]
@@ -1939,6 +2264,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "miso soup"
           }
         ]
@@ -1958,6 +2284,7 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "dumplings"
           }
         ]
@@ -1967,6 +2294,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 box",
             "item": "egg rolls"
           }
         ]
@@ -1976,6 +2304,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen fried rice"
           }
         ]
@@ -1985,6 +2314,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "miso soup"
           }
         ]
@@ -2006,18 +2336,23 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "large flour tortillas"
           },
           {
+            "amount": "2 bags",
             "item": "frozen voila fajita meal"
           },
           {
+            "amount": "1 tub",
             "item": "sour cream"
           },
           {
+            "amount": "1 container",
             "item": "guacamole"
           },
           {
+            "amount": "1 jar",
             "item": "salsa"
           }
         ]
@@ -2027,6 +2362,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "chips"
           }
         ]
@@ -2036,6 +2372,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "rice"
           }
         ]
@@ -2045,6 +2382,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cans",
             "item": "refried beans"
           }
         ]
@@ -2064,10 +2402,24 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2.5 lb",
             "item": "fish"
           },
           {
+            "amount": "2",
             "item": "lemons"
+          },
+          {
+            "amount": "4 tbsp",
+            "item": "butter"
+          },
+          {
+            "amount": "3 cloves",
+            "item": "garlic"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "seafood seasoning"
           }
         ]
       },
@@ -2076,6 +2428,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1.5 cups",
             "item": "quinoa"
           }
         ]
@@ -2085,6 +2438,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "noodles"
           }
         ]
@@ -2094,6 +2448,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bunches",
             "item": "asparagus"
           }
         ]
@@ -2115,16 +2470,20 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 loaves",
             "item": "French bread",
             "note": "or sub buns"
           },
           {
+            "amount": "1 jar",
             "item": "pizza sauce or marinara"
           },
           {
+            "amount": "3 cups",
             "item": "shredded mozzarella"
           },
           {
+            "amount": "1 pack",
             "item": "pepperoni",
             "note": "optional"
           }
@@ -2135,6 +2494,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad kit"
           }
         ]
@@ -2155,8 +2515,8 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "Birds Eye Voila Garlic Chicken",
-            "amount": "1 bag (42 oz)"
+            "amount": "1 bag (42 oz)",
+            "item": "Birds Eye Voila Garlic Chicken"
           }
         ]
       },
@@ -2165,6 +2525,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad"
           }
         ]
@@ -2184,9 +2545,11 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1 loaf",
             "item": "sandwich bread"
           },
           {
+            "amount": "1 pack",
             "item": "cheese"
           }
         ]
@@ -2196,6 +2559,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "3 cans",
             "item": "canned tomato soup"
           }
         ]
@@ -2205,6 +2569,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "apple slices"
           }
         ]
@@ -2214,6 +2579,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 box",
             "item": "crackers"
           }
         ]
@@ -2234,28 +2600,36 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "spaghetti"
           },
           {
+            "amount": "1.5 lb",
             "item": "smoked sausage"
           },
           {
+            "amount": "2",
             "item": "peppers"
           },
           {
+            "amount": "1",
             "item": "onions"
           },
           {
+            "amount": "0.25 cup",
             "item": "sofrito",
             "note": "for the epis"
           },
           {
+            "amount": "3 tbsp",
             "item": "tomato paste"
           },
           {
+            "amount": "1 packet",
             "item": "sazón"
           },
           {
+            "amount": "1 tbsp",
             "item": "sazón completa"
           }
         ]
@@ -2265,6 +2639,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1",
             "item": "baguette"
           }
         ]
@@ -2285,19 +2660,40 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2.5 lb",
             "item": "chicken"
           },
           {
+            "amount": "1",
+            "item": "onions"
+          },
+          {
+            "amount": "4 stalks",
             "item": "celery"
           },
           {
+            "amount": "3",
             "item": "carrots"
           },
           {
+            "amount": "1 cup",
             "item": "long grain white rice"
           },
           {
+            "amount": "10 cups",
             "item": "chicken broth"
+          },
+          {
+            "amount": "3 cloves",
+            "item": "garlic"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "dried thyme"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "dried parsley"
           }
         ]
       },
@@ -2306,6 +2702,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 loaf",
             "item": "bread"
           }
         ]
@@ -2315,6 +2712,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad"
           }
         ]
@@ -2336,44 +2734,44 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "chicken breasts",
-            "amount": "1 pack"
+            "amount": "3 lb",
+            "item": "chicken breasts"
           },
           {
-            "item": "Honey",
-            "amount": ".5 cup"
+            "amount": "0.75 cup",
+            "item": "Honey"
           },
           {
-            "item": "soy sauce",
-            "amount": ".5 cup"
+            "amount": "0.75 cup",
+            "item": "soy sauce"
           },
           {
-            "item": "sesame oil",
-            "amount": "Splash"
+            "amount": "1 tbsp",
+            "item": "sesame oil"
           },
           {
-            "item": "Rice vinegar",
-            "amount": "Splash"
+            "amount": "1 tbsp",
+            "item": "Rice vinegar"
           },
           {
-            "item": "Garlic",
-            "amount": "1 Tbsp"
+            "amount": "2 tbsp",
+            "item": "Garlic"
           },
           {
-            "item": "Ginger",
-            "amount": "1 tsp"
+            "amount": "1 tsp",
+            "item": "Ginger"
           },
           {
-            "item": "red pepper flakes",
-            "amount": "Sprinkle"
+            "amount": "0.5 tsp",
+            "item": "red pepper flakes"
           },
           {
-            "item": "Broccoli",
-            "amount": "1 bag"
+            "amount": "1 bag",
+            "item": "Broccoli"
           },
           {
-            "item": "cornstarch",
-            "amount": "1Tbsp"
+            "amount": "2 tbsp",
+            "item": "cornstarch"
           }
         ]
       },
@@ -2382,6 +2780,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "jasmine rice"
           }
         ]
@@ -2391,9 +2790,11 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 box",
             "item": "egg rolls"
           },
           {
+            "amount": "1 bottle",
             "item": "Sweet and sour sauce"
           }
         ]
@@ -2413,9 +2814,11 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "hot dogs"
           },
           {
+            "amount": "2 packs",
             "item": "hot dog buns"
           }
         ]
@@ -2425,6 +2828,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen fries or onion rings"
           }
         ]
@@ -2434,6 +2838,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "frozen corn",
             "note": "or on the cob"
           }
@@ -2456,22 +2861,28 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "6",
             "item": "large potatoes"
           },
           {
+            "amount": "2.5 lb",
             "item": "steak",
             "note": "cubed"
           },
           {
+            "amount": "2 tbsp",
             "item": "tomato paste"
           },
           {
+            "amount": "1 cup",
             "item": "heavy cream"
           },
           {
+            "amount": "2 cups",
             "item": "shredded cheese"
           },
           {
+            "amount": "1 tub",
             "item": "sour cream"
           }
         ]
@@ -2481,6 +2892,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "Caesar salad kit"
           }
         ]
@@ -2501,19 +2913,24 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 pints",
             "item": "cherry tomatoes"
           },
           {
+            "amount": "1.5 lb",
             "item": "lobster",
             "note": "or claw crab meat"
           },
           {
+            "amount": "2 cans",
             "item": "lobster bisque"
           },
           {
+            "amount": "1 cup",
             "item": "Parmesan cheese"
           },
           {
+            "amount": "1.5 lb",
             "item": "spaghetti"
           }
         ]
@@ -2521,12 +2938,22 @@
       {
         "name": "Garlic Bread",
         "type": "side",
-        "ingredients": []
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "garlic bread"
+          }
+        ]
       },
       {
         "name": "Salad",
         "type": "side",
-        "ingredients": []
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "salad kit"
+          }
+        ]
       }
     ]
   },
@@ -2544,19 +2971,36 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2.5 lb",
             "item": "sirloin steak"
           },
           {
+            "amount": "2",
             "item": "red onion"
           },
           {
+            "amount": "4",
             "item": "Roma tomatoes"
           },
           {
+            "amount": "2 tbsp",
             "item": "ají amarillo"
           },
           {
+            "amount": "1 bag",
             "item": "frozen fries"
+          },
+          {
+            "amount": "0.33 cup",
+            "item": "soy sauce"
+          },
+          {
+            "amount": "3 tbsp",
+            "item": "red wine vinegar"
+          },
+          {
+            "amount": "4 cloves",
+            "item": "garlic"
           }
         ]
       },
@@ -2565,6 +3009,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "rice"
           }
         ]
@@ -2584,21 +3029,35 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2.5 lb",
             "item": "ground pork"
           },
           {
+            "amount": "0.5 cup",
             "item": "ketchup"
           },
           {
+            "amount": "0.25 cup",
             "item": "brown sugar"
           },
           {
+            "amount": "2 tbsp",
             "item": "BBQ seasoning"
           },
           {
+            "amount": "1 bottle",
+            "item": "BBQ sauce"
+          },
+          {
+            "amount": "1 jar",
             "item": "pickles"
           },
           {
+            "amount": "1",
+            "item": "onion"
+          },
+          {
+            "amount": "2 packs",
             "item": "hoagie rolls"
           }
         ]
@@ -2608,6 +3067,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen fries"
           }
         ]
@@ -2617,6 +3077,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad"
           }
         ]
@@ -2638,15 +3099,19 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2",
             "item": "green bell pepper"
           },
           {
+            "amount": "4",
             "item": "tomatoes"
           },
           {
+            "amount": "12",
             "item": "eggs"
           },
           {
+            "amount": "0.5 cup",
             "item": "Parmesan cheese"
           }
         ]
@@ -2656,6 +3121,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "pita or sourdough"
           }
         ]
@@ -2665,10 +3131,12 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "8 oz",
             "item": "feta cheese",
             "note": "block"
           },
           {
+            "amount": "1 jar",
             "item": "honey or fig jam"
           }
         ]
@@ -2689,24 +3157,31 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "hot dogs"
           },
           {
+            "amount": "2 packs",
             "item": "buns"
           },
           {
+            "amount": "1",
             "item": "onions"
           },
           {
+            "amount": "2",
             "item": "peppers"
           },
           {
+            "amount": "2",
             "item": "tomatoes"
           },
           {
+            "amount": "1 jar",
             "item": "jalapeños"
           },
           {
+            "amount": "2 cups",
             "item": "shredded cheese"
           }
         ]
@@ -2716,6 +3191,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen fries"
           }
         ]
@@ -2723,7 +3199,7 @@
     ]
   },
   {
-    "name": "Mississippi Chicken (rolls) 6:50",
+    "name": "Mississippi Chicken (rolls)",
     "video": "https://youtu.be/-jibPRw9H7w?si=oovSw9-cSYICoGTp&t=405",
     "link": "",
     "tags": [
@@ -2736,18 +3212,23 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "chicken breasts"
           },
           {
+            "amount": "1 packet",
             "item": "ranch seasoning"
           },
           {
+            "amount": "1 packet",
             "item": "au jus mix"
           },
           {
+            "amount": "1 stick",
             "item": "butter"
           },
           {
+            "amount": "1 jar",
             "item": "pepperoncini"
           }
         ]
@@ -2757,6 +3238,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "hoagie rolls"
           }
         ]
@@ -2766,9 +3248,11 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "chips"
           },
           {
+            "amount": "1 jar",
             "item": "pickle spears"
           }
         ]
@@ -2778,6 +3262,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "noodle pack"
           }
         ]
@@ -2799,18 +3284,23 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "chicken or beef"
           },
           {
+            "amount": "1 packet",
             "item": "au jus mix"
           },
           {
+            "amount": "1 packet",
             "item": "ranch seasoning"
           },
           {
+            "amount": "1 jar",
             "item": "pepperoncini"
           },
           {
+            "amount": "1 stick",
             "item": "butter"
           }
         ]
@@ -2820,6 +3310,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "rice"
           }
         ]
@@ -2829,6 +3320,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "hoagie rolls"
           }
         ]
@@ -2841,7 +3333,7 @@
     "link": "",
     "tags": [
       "Chicken",
-      "One Pot"
+      "One-pot"
     ],
     "components": [
       {
@@ -2849,32 +3341,33 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "Orzo pasta",
-            "amount": "1 box"
+            "amount": "1 box",
+            "item": "Orzo pasta"
           },
           {
-            "item": "Cream corn",
-            "amount": "1 can"
+            "amount": "1 can",
+            "item": "Cream corn"
           },
           {
+            "amount": "2 tsp",
             "item": "Cajun seasoning"
           },
           {
-            "item": "Chicken stock",
-            "amount": "2 cups"
+            "amount": "4 cups",
+            "item": "Chicken stock"
           },
           {
-            "item": "diced pimentos",
             "amount": "2 jars",
+            "item": "diced pimentos",
             "note": "drained"
           },
           {
-            "item": "Garden vegetable cream cheese",
-            "amount": "1 container"
+            "amount": "1 container",
+            "item": "Garden vegetable cream cheese"
           },
           {
-            "item": "Chicken",
-            "amount": "2 pounds"
+            "amount": "2.5 lb",
+            "item": "Chicken"
           }
         ]
       }
@@ -2894,18 +3387,23 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "petite potatoes"
           },
           {
+            "amount": "3 lb",
             "item": "chicken breasts"
           },
           {
+            "amount": "1 jar",
             "item": "BW Parmesan garlic sauce"
           },
           {
+            "amount": "2 cups",
             "item": "shredded mozzarella"
           },
           {
+            "amount": "0.5 cup",
             "item": "Parmesan cheese",
             "note": "grated"
           }
@@ -2927,9 +3425,11 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "pasta"
           },
           {
+            "amount": "2 jars",
             "item": "marinara sauce"
           }
         ]
@@ -2939,6 +3439,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "green beans"
           }
         ]
@@ -2948,6 +3449,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "garlic bread"
           }
         ]
@@ -2957,6 +3459,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad"
           }
         ]
@@ -2977,16 +3480,20 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "tortellini",
             "note": "or pasta / ravioli"
           },
           {
+            "amount": "1 bag",
             "item": "frozen spinach"
           },
           {
+            "amount": "2 jars",
             "item": "alfredo sauce"
           },
           {
+            "amount": "1 can",
             "item": "diced tomatoes"
           }
         ]
@@ -2996,6 +3503,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "breadsticks"
           }
         ]
@@ -3006,43 +3514,61 @@
     "name": "Pasta Salad",
     "video": "https://www.tiktok.com/t/ZTFhNMKEE/",
     "link": "",
-    "tags": [],
+    "tags": [
+      "Pasta",
+      "No-cook"
+    ],
     "components": [
       {
         "name": "Main Dish",
         "type": "main",
         "ingredients": [
           {
+            "amount": "1 tbsp",
             "item": "Italian seasoning"
           },
           {
+            "amount": "1 tbsp",
             "item": "Dijon mustard"
           },
           {
+            "amount": "1 bottle",
+            "item": "Italian dressing"
+          },
+          {
+            "amount": "1.5 lb",
             "item": "pasta"
           },
           {
+            "amount": "8 oz",
             "item": "diced ham"
           },
           {
+            "amount": "1 pack",
             "item": "pepperoni"
           },
           {
+            "amount": "1 pack",
             "item": "salami"
           },
           {
+            "amount": "1 tub",
             "item": "mozzarella pearls"
           },
           {
+            "amount": "1 pint",
             "item": "cherry tomatoes"
           },
           {
+            "amount": "1",
             "item": "red onion"
           },
           {
+            "amount": "1 jar",
             "item": "banana peppers"
           },
           {
+            "amount": "1 head",
             "item": "lettuce"
           }
         ]
@@ -3063,9 +3589,11 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "pasta"
           },
           {
+            "amount": "2 jars",
             "item": "marinara sauce"
           }
         ]
@@ -3075,6 +3603,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "garlic bread"
           }
         ]
@@ -3084,6 +3613,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad"
           }
         ]
@@ -3093,6 +3623,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen veggies"
           }
         ]
@@ -3102,6 +3633,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 tub",
             "item": "cottage cheese"
           }
         ]
@@ -3123,28 +3655,40 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "bow tie pasta"
           },
           {
+            "amount": "1.5 lb",
             "item": "smoked sausage"
           },
           {
+            "amount": "1",
             "item": "green bell pepper"
           },
           {
+            "amount": "1",
             "item": "onions"
           },
           {
+            "amount": "3 stalks",
             "item": "celery"
           },
           {
+            "amount": "3 tbsp",
             "item": "tomato paste"
           },
           {
+            "amount": "5 cups",
             "item": "chicken broth"
           },
           {
+            "amount": "1 can",
             "item": "cream of celery soup"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "cajun seasoning"
           }
         ]
       }
@@ -3164,15 +3708,19 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "pasta"
           },
           {
+            "amount": "2 jars",
             "item": "marinara sauce"
           },
           {
+            "amount": "1.5 lb",
             "item": "ground Italian sausage"
           },
           {
+            "amount": "1 cup",
             "item": "Parmesan cheese"
           }
         ]
@@ -3182,6 +3730,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad mix or lettuce"
           }
         ]
@@ -3191,6 +3740,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "green beans"
           }
         ]
@@ -3200,6 +3750,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "garlic bread"
           }
         ]
@@ -3219,16 +3770,20 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen meatballs"
           },
           {
+            "amount": "2 cans",
             "item": "pineapple chunks"
           },
           {
+            "amount": "1 bag",
             "item": "peppers and onions",
             "note": "diced"
           },
           {
+            "amount": "1 bottle",
             "item": "BBQ sauce"
           }
         ]
@@ -3238,6 +3793,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "mashed potatoes"
           }
         ]
@@ -3247,6 +3803,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "noodles"
           }
         ]
@@ -3267,9 +3824,11 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "8",
             "item": "pork chops"
           },
           {
+            "amount": "2 packs",
             "item": "lo mein"
           }
         ]
@@ -3279,6 +3838,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 jar",
             "item": "applesauce"
           }
         ]
@@ -3288,6 +3848,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bunches",
             "item": "asparagus"
           }
         ]
@@ -3297,6 +3858,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad"
           }
         ]
@@ -3317,6 +3879,7 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3.5 lb",
             "item": "pork loin",
             "note": "seasoned"
           }
@@ -3327,6 +3890,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 jar",
             "item": "applesauce"
           }
         ]
@@ -3336,12 +3900,15 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 heads",
             "item": "broccoli"
           },
           {
+            "amount": "1 lb",
             "item": "carrots"
           },
           {
+            "amount": "2 lb",
             "item": "petite potatoes"
           }
         ]
@@ -3351,6 +3918,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "dinner rolls"
           }
         ]
@@ -3370,8 +3938,8 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "brown sugar bacon pork tenderloin",
-            "amount": "2"
+            "amount": "2",
+            "item": "brown sugar bacon pork tenderloin"
           }
         ]
       },
@@ -3380,6 +3948,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "petite potatoes",
             "note": "with seasoning"
           }
@@ -3390,6 +3959,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "Knorr noodles"
           }
         ]
@@ -3410,23 +3980,32 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "petite potatoes",
-            "amount": "1.5 lb"
+            "amount": "2 lb",
+            "item": "petite potatoes"
           },
           {
+            "amount": "2 packets",
             "item": "taco seasoning"
           },
           {
+            "amount": "1.5 lb",
             "item": "ground beef"
           },
           {
+            "amount": "1 can",
             "item": "Rotel tomatoes"
           },
           {
+            "amount": "2 cups",
             "item": "shredded cheese"
           },
           {
+            "amount": "1 container",
             "item": "guacamole"
+          },
+          {
+            "amount": "1 pack",
+            "item": "flour tortillas"
           }
         ]
       },
@@ -3435,6 +4014,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "tortilla chips"
           }
         ]
@@ -3444,6 +4024,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 jar",
             "item": "queso"
           }
         ]
@@ -3464,13 +4045,15 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "Pulled Pork",
-            "amount": "16 oz"
+            "amount": "2 packs (16 oz)",
+            "item": "Pulled Pork"
           },
           {
+            "amount": "1 bottle",
             "item": "barbecue sauce"
           },
           {
+            "amount": "2 packs",
             "item": "Slider buns"
           }
         ]
@@ -3490,10 +4073,16 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "tortillas"
           },
           {
+            "amount": "1 jar",
             "item": "queso"
+          },
+          {
+            "amount": "3 cups",
+            "item": "shredded Mexican cheese"
           }
         ]
       },
@@ -3502,6 +4091,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 pouches",
             "item": "Spanish rice"
           }
         ]
@@ -3511,6 +4101,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "frozen corn"
           }
         ]
@@ -3520,6 +4111,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad"
           }
         ]
@@ -3540,30 +4132,39 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 tbsp",
             "item": "red curry paste"
           },
           {
+            "amount": "0.33 cup",
             "item": "peanut butter"
           },
           {
+            "amount": "1 tbsp",
             "item": "sesame oil"
           },
           {
+            "amount": "2 cans",
             "item": "coconut milk"
           },
           {
+            "amount": "3 tbsp",
             "item": "soy sauce"
           },
           {
+            "amount": "4 cups",
             "item": "chicken broth"
           },
           {
+            "amount": "6 packs",
             "item": "ramen"
           },
           {
+            "amount": "1 lb",
             "item": "bok choy"
           },
           {
+            "amount": "6",
             "item": "eggs"
           }
         ]
@@ -3573,6 +4174,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "dumplings"
           }
         ]
@@ -3582,6 +4184,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "edamame"
           }
         ]
@@ -3602,9 +4205,11 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "ravioli"
           },
           {
+            "amount": "2 jars",
             "item": "marinara sauce"
           }
         ]
@@ -3614,6 +4219,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "Brussels sprouts"
           }
         ]
@@ -3623,6 +4229,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "garlic bread"
           }
         ]
@@ -3632,6 +4239,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad"
           }
         ]
@@ -3652,23 +4260,41 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "flank steak",
             "note": "or hanger"
           },
           {
+            "amount": "1 bag",
             "item": "peppers and onions"
           },
           {
+            "amount": "3 tbsp",
             "item": "tomato paste"
           },
           {
+            "amount": "1 can",
             "item": "diced tomatoes"
           },
           {
+            "amount": "1 jar",
             "item": "green olives"
           },
           {
+            "amount": "1 cup",
             "item": "beef broth"
+          },
+          {
+            "amount": "4 cloves",
+            "item": "garlic"
+          },
+          {
+            "amount": "2 tsp",
+            "item": "cumin"
+          },
+          {
+            "amount": "2 tsp",
+            "item": "dried oregano"
           }
         ]
       },
@@ -3677,6 +4303,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "plantain chips"
           }
         ]
@@ -3686,6 +4313,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "rice"
           }
         ]
@@ -3695,6 +4323,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cans",
             "item": "canned black beans"
           }
         ]
@@ -3715,12 +4344,21 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "pasta"
           },
           {
+            "amount": "2 jars",
             "item": "marinara sauce"
-          },
+          }
+        ]
+      },
+      {
+        "name": "Salad",
+        "type": "side",
+        "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad kit"
           }
         ]
@@ -3730,6 +4368,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "garlic bread"
           }
         ]
@@ -3739,6 +4378,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "green beans"
           }
         ]
@@ -3748,6 +4388,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 tub",
             "item": "cottage cheese"
           }
         ]
@@ -3768,6 +4409,7 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 boxes",
             "item": "Salisbury steak"
           }
         ]
@@ -3777,6 +4419,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "mashed potatoes"
           }
         ]
@@ -3786,6 +4429,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "corn"
           }
         ]
@@ -3795,9 +4439,11 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "Brussels sprouts"
           },
           {
+            "amount": "1 bottle",
             "item": "balsamic glaze"
           }
         ]
@@ -3817,6 +4463,7 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2.5 lb",
             "item": "salmon"
           }
         ]
@@ -3826,6 +4473,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bunches",
             "item": "asparagus"
           }
         ]
@@ -3835,6 +4483,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "rice"
           }
         ]
@@ -3844,6 +4493,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1.5 cups",
             "item": "quinoa"
           }
         ]
@@ -3863,14 +4513,16 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "smoked sausage"
           },
           {
+            "amount": "1",
             "item": "onions"
           },
           {
-            "item": "Knorr cheddar broccoli sides",
-            "amount": "2"
+            "amount": "3",
+            "item": "Knorr cheddar broccoli sides"
           }
         ]
       }
@@ -3891,16 +4543,20 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "smoked sausage",
             "note": "or kielbasa, sliced"
           },
           {
+            "amount": "1 bag",
             "item": "frozen peppers and onions"
           },
           {
+            "amount": "2 tbsp",
             "item": "olive oil"
           },
           {
+            "amount": "2 packs",
             "item": "hoagie rolls"
           }
         ]
@@ -3910,6 +4566,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen fries"
           }
         ]
@@ -3931,12 +4588,15 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "shrimp"
           },
           {
+            "amount": "1.5 lb",
             "item": "fettuccine"
           },
           {
+            "amount": "2 jars",
             "item": "alfredo sauce"
           }
         ]
@@ -3946,6 +4606,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "garlic bread"
           }
         ]
@@ -3955,6 +4616,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bunches",
             "item": "asparagus"
           }
         ]
@@ -3964,6 +4626,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad kit"
           }
         ]
@@ -3985,29 +4648,37 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "lemons",
-            "amount": "2"
+            "amount": "2",
+            "item": "lemons"
           },
           {
-            "item": "onions",
             "amount": "2",
+            "item": "onions",
             "note": "yellow"
           },
           {
+            "amount": "0.25 cup",
             "item": "Old Bay"
           },
           {
+            "amount": "3 lb",
             "item": "petite potatoes"
           },
           {
+            "amount": "6 ears",
             "item": "corn on the cob"
           },
           {
-            "item": "smoked sausage",
-            "amount": "4"
+            "amount": "2 packs",
+            "item": "smoked sausage"
           },
           {
+            "amount": "3 lb",
             "item": "shrimp"
+          },
+          {
+            "amount": "1 stick",
+            "item": "butter"
           }
         ]
       }
@@ -4026,12 +4697,15 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "ground turkey"
           },
           {
+            "amount": "2 packets",
             "item": "sloppy joe mix"
           },
           {
+            "amount": "2 packs",
             "item": "buns"
           }
         ]
@@ -4041,6 +4715,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "chips"
           }
         ]
@@ -4050,6 +4725,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "green beans"
           }
         ]
@@ -4059,24 +4735,31 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 heads",
             "item": "lettuce wedge"
           },
           {
+            "amount": "1 bag",
             "item": "salad toppings"
           },
           {
+            "amount": "1 pack",
             "item": "bacon"
           },
           {
+            "amount": "1 bag",
             "item": "crisps"
           },
           {
+            "amount": "1 cup",
             "item": "cheese"
           },
           {
+            "amount": "8 oz",
             "item": "ham"
           },
           {
+            "amount": "1 bottle",
             "item": "ranch dressing"
           }
         ]
@@ -4097,21 +4780,27 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "ground pork"
           },
           {
+            "amount": "1 bunch",
             "item": "green onion"
           },
           {
+            "amount": "1 tbsp",
             "item": "sesame oil"
           },
           {
+            "amount": "3 tbsp",
             "item": "soy sauce"
           },
           {
+            "amount": "1 bag",
             "item": "cole slaw"
           },
           {
+            "amount": "1 pack",
             "item": "flour tortillas"
           }
         ]
@@ -4121,6 +4810,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 pouches",
             "item": "cilantro lime rice"
           }
         ]
@@ -4141,19 +4831,28 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "ground chicken"
           },
           {
+            "amount": "1 pack",
             "item": "flour tortillas"
           },
           {
+            "amount": "1 jar",
             "item": "sweet gherkins"
           },
           {
+            "amount": "1 bag",
             "item": "shredded lettuce"
           },
           {
+            "amount": "0.5 cup",
             "item": "Parmesan cheese"
+          },
+          {
+            "amount": "1 jar",
+            "item": "mayo"
           }
         ]
       },
@@ -4162,6 +4861,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen fries"
           }
         ]
@@ -4182,22 +4882,36 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 packs",
             "item": "hot dogs"
           },
           {
+            "amount": "1 pack",
             "item": "bacon"
           },
           {
+            "amount": "1 jar",
             "item": "jalapeño salsa"
           },
           {
+            "amount": "2 packs",
             "item": "bolillo buns"
           },
           {
+            "amount": "2 cans",
             "item": "Mexican pinto beans"
           },
           {
+            "amount": "1 cup",
             "item": "cotija cheese"
+          },
+          {
+            "amount": "1",
+            "item": "onions"
+          },
+          {
+            "amount": "2",
+            "item": "tomatoes"
           }
         ]
       },
@@ -4206,6 +4920,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen fries"
           }
         ]
@@ -4226,15 +4941,19 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "peppers and onions"
           },
           {
+            "amount": "2 lb",
             "item": "cubed chicken"
           },
           {
+            "amount": "2 bags",
             "item": "frozen tortellini"
           },
           {
+            "amount": "0.5 cup",
             "item": "southwestern ranch"
           }
         ]
@@ -4256,15 +4975,19 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "spaghetti"
           },
           {
+            "amount": "2 jars",
             "item": "marinara sauce"
           },
           {
+            "amount": "1 cup",
             "item": "Parmesan cheese"
           },
           {
+            "amount": "1 bag",
             "item": "frozen meatballs"
           }
         ]
@@ -4274,6 +4997,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad"
           }
         ]
@@ -4283,6 +5007,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 loaf",
             "item": "bread"
           }
         ]
@@ -4303,16 +5028,24 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "spaghetti"
           },
           {
+            "amount": "0.67 cup",
             "item": "olive oil"
           },
           {
+            "amount": "8 cloves",
             "item": "garlic"
           },
           {
+            "amount": "1 tsp",
             "item": "red pepper flakes"
+          },
+          {
+            "amount": "1 cup",
+            "item": "Parmesan cheese"
           }
         ]
       },
@@ -4321,6 +5054,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "garlic bread"
           }
         ]
@@ -4330,6 +5064,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "salad"
           }
         ]
@@ -4350,21 +5085,27 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2.5 lb",
             "item": "chicken breasts"
           },
           {
+            "amount": "1 can",
             "item": "Rotel tomatoes"
           },
           {
+            "amount": "2 boxes",
             "item": "Spanish Rice-A-Roni"
           },
           {
+            "amount": "1 can",
             "item": "corn"
           },
           {
+            "amount": "1 jar",
             "item": "Velveeta queso blanco"
           },
           {
+            "amount": "1 can",
             "item": "evaporated milk"
           }
         ]
@@ -4375,31 +5116,33 @@
     "name": "Staples",
     "video": "",
     "link": "",
-    "tags": [],
+    "tags": [
+      "Staples"
+    ],
     "components": [
       {
         "name": "Main Dish",
         "type": "main",
         "ingredients": [
           {
-            "item": "Diet Mountain 2 liter bottles",
-            "amount": "2"
+            "amount": "2",
+            "item": "Diet Mountain 2 liter bottles"
           },
           {
-            "item": "Skim milk",
-            "amount": "1"
+            "amount": "1 gallon",
+            "item": "Skim milk"
           },
           {
-            "item": "Bananas",
-            "amount": "1"
+            "amount": "1 bunch",
+            "item": "Bananas"
           },
           {
-            "item": "Hazelnut creamer",
-            "amount": "1"
+            "amount": "1",
+            "item": "Hazelnut creamer"
           },
           {
-            "item": "Whole Wheat Bread",
-            "amount": "1"
+            "amount": "1 loaf",
+            "item": "Whole Wheat Bread"
           }
         ]
       }
@@ -4419,7 +5162,20 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "strip steak"
+          },
+          {
+            "amount": "4 tbsp",
+            "item": "butter"
+          },
+          {
+            "amount": "4 cloves",
+            "item": "garlic"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "steak seasoning"
           }
         ]
       },
@@ -4428,6 +5184,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "potatoes"
           }
         ]
@@ -4437,6 +5194,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 heads",
             "item": "broccoli"
           }
         ]
@@ -4456,21 +5214,27 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "6",
             "item": "bell peppers"
           },
           {
+            "amount": "1.5 lb",
             "item": "ground beef"
           },
           {
+            "amount": "1",
             "item": "onions"
           },
           {
+            "amount": "2 pouches",
             "item": "precooked basmati rice"
           },
           {
+            "amount": "1 jar",
             "item": "marinara sauce"
           },
           {
+            "amount": "2 cups",
             "item": "shredded Italian cheese"
           }
         ]
@@ -4490,24 +5254,31 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "potatoes"
           },
           {
+            "amount": "2 cans",
             "item": "green beans"
           },
           {
+            "amount": "1",
             "item": "onions"
           },
           {
+            "amount": "1.5 lb",
             "item": "smoked sausage"
           },
           {
+            "amount": "1 packet",
             "item": "onion soup mix"
           },
           {
+            "amount": "1 stick",
             "item": "butter"
           },
           {
+            "amount": "1 lb",
             "item": "Bacon"
           }
         ]
@@ -4517,6 +5288,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "Caesar salad kit"
           }
         ]
@@ -4526,6 +5298,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 loaf",
             "item": "French bread"
           }
         ]
@@ -4546,15 +5319,19 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2.5 lb",
             "item": "pork tenderloin"
           },
           {
+            "amount": "1 jar",
             "item": "BW sweet and sour sauce"
           },
           {
+            "amount": "1 can",
             "item": "pineapple chunks"
           },
           {
+            "amount": "1 bag",
             "item": "peppers and onions",
             "note": "chopped"
           }
@@ -4565,6 +5342,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "rice"
           }
         ]
@@ -4574,6 +5352,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "broccoli"
           }
         ]
@@ -4593,42 +5372,55 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "ground turkey"
           },
           {
+            "amount": "2 packets",
             "item": "taco seasoning"
           },
           {
+            "amount": "2 heads",
             "item": "lettuce"
           },
           {
+            "amount": "3",
             "item": "tomatoes"
           },
           {
+            "amount": "2 cups",
             "item": "Cheddar cheese"
           },
           {
+            "amount": "2",
             "item": "avocado"
           },
           {
+            "amount": "1 can",
             "item": "canned kidney beans"
           },
           {
+            "amount": "1 jar",
             "item": "salsa"
           },
           {
+            "amount": "1 tub",
             "item": "sour cream"
           },
           {
+            "amount": "1 bottle",
             "item": "Catalina dressing"
           },
           {
+            "amount": "1 bag",
             "item": "Nacho Doritos"
           },
           {
+            "amount": "1 bottle",
             "item": "Ranch"
           },
           {
+            "amount": "1 bottle",
             "item": "Taco sauce"
           }
         ]
@@ -4648,33 +5440,43 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "ground turkey"
           },
           {
+            "amount": "2 packets",
             "item": "taco seasoning"
           },
           {
+            "amount": "1 pack",
             "item": "tortillas"
           },
           {
+            "amount": "1 box",
             "item": "taco shells"
           },
           {
+            "amount": "2 cups",
             "item": "shredded cheese"
           },
           {
+            "amount": "1 head",
             "item": "lettuce"
           },
           {
+            "amount": "2",
             "item": "tomatoes"
           },
           {
+            "amount": "1 tub",
             "item": "sour cream"
           },
           {
+            "amount": "1 container",
             "item": "guacamole"
           },
           {
+            "amount": "1 jar",
             "item": "salsa"
           }
         ]
@@ -4684,6 +5486,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "rice"
           }
         ]
@@ -4693,6 +5496,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cans",
             "item": "beans"
           }
         ]
@@ -4702,9 +5506,11 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "tortilla chips"
           },
           {
+            "amount": "1 jar",
             "item": "queso"
           }
         ]
@@ -4724,18 +5530,23 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 bags",
             "item": "frozen meatballs"
           },
           {
+            "amount": "1 bag",
             "item": "frozen peppers and onions"
           },
           {
+            "amount": "1 can",
             "item": "pineapple chunks"
           },
           {
+            "amount": "1 bottle",
             "item": "Kinder's sweet sesame teriyaki"
           },
           {
+            "amount": "2 cups",
             "item": "jasmine rice"
           }
         ]
@@ -4755,21 +5566,27 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 cans (28 oz)",
             "item": "canned crushed tomatoes"
           },
           {
+            "amount": "4 cups",
             "item": "chicken or vegetable broth"
           },
           {
+            "amount": "4 cloves",
             "item": "garlic"
           },
           {
+            "amount": "1",
             "item": "onions"
           },
           {
+            "amount": "1 bunch",
             "item": "basil"
           },
           {
+            "amount": "1 cup",
             "item": "heavy cream",
             "note": "or milk, optional"
           }
@@ -4780,12 +5597,15 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 loaf",
             "item": "sandwich bread"
           },
           {
+            "amount": "1 pack",
             "item": "sliced cheese"
           },
           {
+            "amount": "4 tbsp",
             "item": "butter"
           }
         ]
@@ -4806,7 +5626,20 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 boxes",
             "item": "Tuna Helper"
+          },
+          {
+            "amount": "2 cans",
+            "item": "tuna"
+          },
+          {
+            "amount": "1 cup",
+            "item": "milk"
+          },
+          {
+            "amount": "4 tbsp",
+            "item": "butter"
           }
         ]
       }
@@ -4816,21 +5649,35 @@
     "name": "Turkey sausage orzo",
     "video": "",
     "link": "https://thedomesticgeek.com/turkey-sausage-broccolini-orzo/",
-    "tags": [],
+    "tags": [
+      "Sausage",
+      "One-pot"
+    ],
     "components": [
       {
         "name": "Main Dish",
         "type": "main",
         "ingredients": [
           {
+            "amount": "1.5 lb",
             "item": "turkey sausage"
           },
           {
+            "amount": "1 box",
             "item": "orzo"
           },
           {
+            "amount": "2 heads",
             "item": "broccoli",
             "note": "or broccolini"
+          },
+          {
+            "amount": "4 cups",
+            "item": "chicken broth"
+          },
+          {
+            "amount": "0.5 cup",
+            "item": "Parmesan cheese"
           }
         ]
       },
@@ -4839,6 +5686,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 tub",
             "item": "cottage cheese"
           }
         ]
@@ -4848,6 +5696,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "garlic bread",
             "note": "cheesy"
           }
@@ -4869,31 +5718,40 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "3 lb",
             "item": "chicken breasts"
           },
           {
+            "amount": "2 cups",
             "item": "heavy cream",
             "note": "or milk + butter"
           },
           {
+            "amount": "1 cup",
             "item": "Parmesan cheese"
           },
           {
+            "amount": "6 cloves",
             "item": "garlic"
           },
           {
+            "amount": "1 pint",
             "item": "cherry tomatoes"
           },
           {
+            "amount": "1 bag",
             "item": "spinach"
           },
           {
+            "amount": "1 cup",
             "item": "chicken broth"
           },
           {
+            "amount": "1 tbsp",
             "item": "Italian seasoning"
           },
           {
+            "amount": "0.5 tsp",
             "item": "red pepper flakes",
             "note": "optional"
           }
@@ -4904,6 +5762,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "jasmine rice"
           }
         ]
@@ -4913,6 +5772,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 lb",
             "item": "Brussels sprouts"
           }
         ]
@@ -4934,37 +5794,60 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "2 cans",
             "item": "chickpeas"
           },
           {
+            "amount": "1 cup",
             "item": "peas"
           },
           {
+            "amount": "2",
             "item": "sweet potatoes"
           },
           {
+            "amount": "2",
             "item": "bell peppers"
           },
           {
+            "amount": "1 head",
             "item": "broccoli"
           },
           {
+            "amount": "1 bag",
             "item": "spinach"
           },
           {
+            "amount": "2 cans",
             "item": "coconut milk"
           },
           {
+            "amount": "1 can (28 oz)",
             "item": "canned crushed tomatoes"
           },
           {
+            "amount": "1 tsp",
             "item": "turmeric"
           },
           {
+            "amount": "2 tsp",
             "item": "coriander"
           },
           {
+            "amount": "1 tbsp",
             "item": "garam masala"
+          },
+          {
+            "amount": "1",
+            "item": "onion"
+          },
+          {
+            "amount": "4 cloves",
+            "item": "garlic"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "ginger"
           }
         ]
       },
@@ -4973,6 +5856,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 pack",
             "item": "naan"
           }
         ]
@@ -4982,6 +5866,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "2 cups",
             "item": "jasmine rice"
           }
         ]
@@ -5002,9 +5887,11 @@
         "type": "main",
         "ingredients": [
           {
+            "amount": "5 lb",
             "item": "wings"
           },
           {
+            "amount": "1 bottle",
             "item": "wing sauce"
           }
         ]
@@ -5014,6 +5901,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bunch",
             "item": "celery"
           }
         ]
@@ -5023,6 +5911,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 bag",
             "item": "carrots"
           }
         ]
@@ -5032,6 +5921,7 @@
         "type": "side",
         "ingredients": [
           {
+            "amount": "1 jar",
             "item": "blue cheese dip"
           }
         ]

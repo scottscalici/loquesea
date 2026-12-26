@@ -3058,5 +3058,23 @@
       "size": "8 oz",
       "image": "https://www.kroger.com/product/images/medium/front/0001111081237"
     }
+  },
+  "mild italian sausage links": {
+    "kroger": {
+      "upc": "0001111097260",
+      "productId": "0001111097260",
+      "description": "Kroger® Mild Italian Sausage",
+      "size": "18 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111097260"
+    }
+  },
+  "frozen corn or green beans": {
+    "kroger": {
+      "upc": "0001450000937",
+      "productId": "0001450000937",
+      "description": "Birds Eye Mixed Vegetables, Corn, Carrots, Green Beans & Peas, Frozen Vegetables",
+      "size": "80 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001450000937"
+    }
   }
 }
