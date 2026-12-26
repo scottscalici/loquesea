@@ -274,6 +274,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001111008596"
     }
   },
+  "beef consomme": {
+    "kroger": {
+      "upc": "0005100022464",
+      "productId": "0005100022464",
+      "description": "Swanson® 100% Natural Unsalted Beef Broth",
+      "size": "32 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0005100022464"
+    }
+  },
   "beef stew meat": {
     "kroger": {
       "upc": "0001111069231",
