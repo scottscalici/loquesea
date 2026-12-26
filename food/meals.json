@@ -3647,6 +3647,115 @@
     ]
   },
   {
+    "name": "Mexican Pizzas",
+    "video": "https://www.tiktok.com/t/ZPFqVWu2h/",
+    "link": "",
+    "tags": [
+      "Mexican",
+      "Beef",
+      "Sheet pan"
+    ],
+    "components": [
+      {
+        "name": "Main Dish",
+        "type": "main",
+        "ingredients": [
+          {
+            "amount": "3 packs",
+            "item": "flour tortillas",
+            "note": "fajita size; 24 tortillas makes 12 pizzas"
+          },
+          {
+            "amount": "0.75 cup",
+            "item": "vegetable oil",
+            "note": "for frying the tortillas"
+          },
+          {
+            "amount": "1.5 lb",
+            "item": "ground beef"
+          },
+          {
+            "amount": "1",
+            "item": "onions",
+            "note": "chopped"
+          },
+          {
+            "amount": "0.75 tsp",
+            "item": "kosher salt"
+          },
+          {
+            "amount": "0.75 tsp",
+            "item": "black pepper"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "chili powder"
+          },
+          {
+            "amount": "1.5 tsp",
+            "item": "cumin"
+          },
+          {
+            "amount": "1.5 tsp",
+            "item": "dried cilantro"
+          },
+          {
+            "amount": "0.25 tsp",
+            "item": "cayenne"
+          },
+          {
+            "amount": "1.5 tbsp",
+            "item": "garlic",
+            "note": "minced"
+          },
+          {
+            "amount": "2 cans",
+            "item": "refried beans",
+            "note": "warmed"
+          },
+          {
+            "amount": "1 bottle",
+            "item": "Taco sauce"
+          },
+          {
+            "amount": "3 cups",
+            "item": "shredded cheese"
+          },
+          {
+            "amount": "2",
+            "item": "Roma tomatoes",
+            "note": "diced"
+          },
+          {
+            "amount": "1 bunch",
+            "item": "green onion",
+            "note": "chopped"
+          }
+        ]
+      },
+      {
+        "name": "Spanish Rice",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "2 pouches",
+            "item": "Spanish rice"
+          }
+        ]
+      },
+      {
+        "name": "Side Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "salad kit"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Mississippi Chicken (rolls)",
     "video": "https://youtu.be/-jibPRw9H7w?si=oovSw9-cSYICoGTp&t=405",
     "link": "",
