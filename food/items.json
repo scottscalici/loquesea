@@ -2547,6 +2547,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001111011745"
     }
   },
+  "red wine vinegar": {
+    "kroger": {
+      "upc": "0001111000508",
+      "productId": "0001111000508",
+      "description": "Kroger® Red Wine Vinegar",
+      "size": "12.7 fl oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111000508"
+    }
+  },
   "reduced-fat green pesto": {
     "kroger": {
       "upc": "0007680800787",
