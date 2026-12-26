@@ -1287,9 +1287,9 @@
         "type": "main",
         "ingredients": [
           {
-            "item": "rotisserie chicken",
-            "amount": "1",
-            "note": "shredded into big chunks"
+            "item": "pulled chicken",
+            "amount": "2 lb",
+            "note": "big chunks"
           },
           {
             "item": "cream of celery soup",
@@ -1472,8 +1472,8 @@
         "type": "main",
         "ingredients": [
           {
-            "amount": "1",
-            "item": "rotisserie chicken",
+            "amount": "2 lb",
+            "item": "pulled chicken",
             "note": "or deli chicken"
           },
           {
@@ -2148,8 +2148,8 @@
         "type": "main",
         "ingredients": [
           {
-            "amount": "1",
-            "item": "rotisserie chicken",
+            "amount": "2 lb",
+            "item": "pulled chicken",
             "note": "shredded"
           },
           {
