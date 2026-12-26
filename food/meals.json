@@ -5672,6 +5672,90 @@
     ]
   },
   {
+    "name": "Spinach Alfredo Chicken, Potatoes & Pasta",
+    "video": "https://www.tiktok.com/t/ZPFqVQFcW/",
+    "link": "https://yourbarefootneighbor.com/spinach-alfredo-potatoes-and-chicken/",
+    "tags": [
+      "Chicken",
+      "Pasta",
+      "Potatoes",
+      "Sheet pan"
+    ],
+    "components": [
+      {
+        "name": "Main Dish",
+        "type": "main",
+        "ingredients": [
+          {
+            "amount": "2.5 lb",
+            "item": "petite potatoes",
+            "note": "baby golds, cut into chunks"
+          },
+          {
+            "amount": "1 jar",
+            "item": "sundried tomatoes",
+            "note": "oil-packed; save the oil"
+          },
+          {
+            "amount": "3 packets",
+            "item": "zesty Italian dressing mix",
+            "note": "divided"
+          },
+          {
+            "amount": "2 jars",
+            "item": "alfredo sauce",
+            "note": "divided"
+          },
+          {
+            "amount": "3 lb",
+            "item": "chicken breasts",
+            "note": "halved into thin cutlets"
+          },
+          {
+            "amount": "1 bag",
+            "item": "baby spinach"
+          },
+          {
+            "amount": "0.5 tsp",
+            "item": "red pepper flakes",
+            "note": "to taste"
+          }
+        ]
+      },
+      {
+        "name": "Pasta",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 lb",
+            "item": "penne",
+            "note": "cooked and tossed with the sauce"
+          }
+        ]
+      },
+      {
+        "name": "Garlic Bread",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 pack",
+            "item": "garlic bread"
+          }
+        ]
+      },
+      {
+        "name": "Side Salad",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "salad kit"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Staples",
     "video": "",
     "link": "",
