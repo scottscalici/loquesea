@@ -1273,6 +1273,52 @@
     ]
   },
   {
+    "name": "Chicken & Dumplings (30-minute)",
+    "video": "https://www.tiktok.com/t/ZT5o15eHU/",
+    "link": "",
+    "tags": [
+      "Chicken",
+      "Soup",
+      "One-pot"
+    ],
+    "components": [
+      {
+        "name": "Main Dish",
+        "type": "main",
+        "ingredients": [
+          {
+            "item": "rotisserie chicken",
+            "amount": "1",
+            "note": "shredded into big chunks"
+          },
+          {
+            "item": "cream of celery soup",
+            "amount": "2 cans"
+          },
+          {
+            "item": "chicken stock",
+            "amount": "2 boxes (32 oz)"
+          },
+          {
+            "item": "canned biscuits",
+            "amount": "2 cans (8 ct)",
+            "note": "rolled thin and cut into strips"
+          },
+          {
+            "item": "all-purpose flour",
+            "amount": "0.5 cup",
+            "note": "for rolling"
+          },
+          {
+            "item": "black pepper",
+            "amount": "1 tbsp",
+            "note": "lots, to taste"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Chicken Alfredo",
     "video": "https://www.tiktok.com/t/ZTHsqX1VwaJoB-sG7Ov/",
     "link": "",
