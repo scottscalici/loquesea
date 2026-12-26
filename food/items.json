@@ -1664,6 +1664,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0004150080502"
     }
   },
+  "italian dressing": {
+    "kroger": {
+      "upc": "0001111067425",
+      "productId": "0001111067425",
+      "description": "Kroger® Zesty Italian Salad Dressing",
+      "size": "16 fl oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111067425"
+    }
+  },
   "italian seasoning": {
     "pantry": true,
     "kroger": {
