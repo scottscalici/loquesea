@@ -1775,6 +1775,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0002100065883"
     }
   },
+  "maple syrup": {
+    "kroger": {
+      "upc": "0001111011860",
+      "productId": "0001111011860",
+      "description": "Kroger® Original Pancake Syrup",
+      "size": "24 fl oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111011860"
+    }
+  },
   "marinara sauce": {
     "kroger": {
       "upc": "0001111013416",
