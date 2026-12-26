@@ -983,6 +983,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0000000004062"
     }
   },
+  "cumin": {
+    "kroger": {
+      "upc": "0002150001457",
+      "productId": "0002150001457",
+      "description": "Lawry's Ground Cumin",
+      "size": "2 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0002150001457"
+    }
+  },
   "curry powder": {
     "pantry": true,
     "kroger": {
