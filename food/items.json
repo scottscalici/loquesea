@@ -119,6 +119,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001111091620"
     }
   },
+  "baby portobello mushrooms": {
+    "kroger": {
+      "upc": "0001111091493",
+      "productId": "0001111091493",
+      "description": "Kroger® Sliced Baby Bella Mushrooms",
+      "size": "8 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111091493"
+    }
+  },
   "baby spinach": {
     "kroger": {
       "upc": "0001111091649",
