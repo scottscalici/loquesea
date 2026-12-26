@@ -1093,6 +1093,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001111011740"
     }
   },
+  "dried thyme": {
+    "kroger": {
+      "upc": "0001111072059",
+      "productId": "0001111072059",
+      "description": "Kroger® Ground Thyme Shaker",
+      "size": "1.38 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111072059"
+    }
+  },
   "dumplings": {
     "kroger": {
       "upc": "0080717654009",
