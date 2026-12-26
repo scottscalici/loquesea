@@ -319,6 +319,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001450001421"
     }
   },
+  "black pepper": {
+    "kroger": {
+      "upc": "0001111000311",
+      "productId": "0001111000311",
+      "description": "Kroger® Whole Black Peppercorns Shaker",
+      "size": "1.75 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111000311"
+    }
+  },
   "blue cheese dip": {
     "kroger": {
       "upc": "0007020050421",
@@ -1138,6 +1147,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0001111084961"
     }
   },
+  "frozen corn or green beans": {
+    "kroger": {
+      "upc": "0001450000937",
+      "productId": "0001450000937",
+      "description": "Birds Eye Mixed Vegetables, Corn, Carrots, Green Beans & Peas, Frozen Vegetables",
+      "size": "80 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001450000937"
+    }
+  },
   "frozen dumplings": {
     "kroger": {
       "upc": "0080717671322",
@@ -1792,6 +1810,15 @@
       "description": "Ben's Original Ready Rice Spanish Style Flavored Rice, Easy Dinner Side, 17.3 oz Pouch",
       "size": "17.3 oz",
       "image": "https://www.kroger.com/product/images/medium/front/0005480042484"
+    }
+  },
+  "mild italian sausage links": {
+    "kroger": {
+      "upc": "0001111097260",
+      "productId": "0001111097260",
+      "description": "Kroger® Mild Italian Sausage",
+      "size": "18 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111097260"
     }
   },
   "mild italian sausage links ((about 8))": {
@@ -3057,24 +3084,6 @@
       "description": "Kroger Original Yellow Mustard",
       "size": "8 oz",
       "image": "https://www.kroger.com/product/images/medium/front/0001111081237"
-    }
-  },
-  "mild italian sausage links": {
-    "kroger": {
-      "upc": "0001111097260",
-      "productId": "0001111097260",
-      "description": "Kroger® Mild Italian Sausage",
-      "size": "18 oz",
-      "image": "https://www.kroger.com/product/images/medium/front/0001111097260"
-    }
-  },
-  "frozen corn or green beans": {
-    "kroger": {
-      "upc": "0001450000937",
-      "productId": "0001450000937",
-      "description": "Birds Eye Mixed Vegetables, Corn, Carrots, Green Beans & Peas, Frozen Vegetables",
-      "size": "80 oz",
-      "image": "https://www.kroger.com/product/images/medium/front/0001450000937"
     }
   }
 }
