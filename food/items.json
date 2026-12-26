@@ -1969,6 +1969,15 @@
       "image": "https://www.kroger.com/product/images/medium/front/0063912388000"
     }
   },
+  "onion powder": {
+    "kroger": {
+      "upc": "0001111011746",
+      "productId": "0001111011746",
+      "description": "Smart Way™ Onion Powder",
+      "size": "1.75 oz",
+      "image": "https://www.kroger.com/product/images/medium/front/0001111011746"
+    }
+  },
   "onion soup mix": {
     "kroger": {
       "upc": "0004100000362",
