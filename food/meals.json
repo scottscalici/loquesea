@@ -3285,6 +3285,107 @@
     ]
   },
   {
+    "name": "Lazy Wonton Soup",
+    "video": "https://www.tiktok.com/t/ZT5oJYdyx/",
+    "link": "",
+    "tags": [
+      "Soup",
+      "Asian",
+      "Pork",
+      "One-pot"
+    ],
+    "components": [
+      {
+        "name": "Main Dish",
+        "type": "main",
+        "ingredients": [
+          {
+            "amount": "1 lb",
+            "item": "ground pork"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "sesame oil",
+            "note": "divided: half for the pork, half for the soup"
+          },
+          {
+            "amount": "2 tbsp",
+            "item": "soy sauce"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "garlic",
+            "note": "minced"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "ginger paste"
+          },
+          {
+            "amount": "1 tsp",
+            "item": "onion powder"
+          },
+          {
+            "amount": "0.5 tsp",
+            "item": "black pepper"
+          },
+          {
+            "amount": "1 jar",
+            "item": "chili crisp oil",
+            "note": "optional"
+          },
+          {
+            "amount": "8 cups",
+            "item": "chicken broth",
+            "note": "or bone broth"
+          },
+          {
+            "amount": "1 bag",
+            "item": "cole slaw",
+            "note": "coleslaw mix"
+          },
+          {
+            "amount": "1 tbsp",
+            "item": "rice vinegar"
+          },
+          {
+            "amount": "1 tsp",
+            "item": "garlic powder"
+          },
+          {
+            "amount": "1 bag (24 oz)",
+            "item": "frozen mini wontons"
+          },
+          {
+            "amount": "1 bunch",
+            "item": "green onion",
+            "note": "for topping"
+          }
+        ]
+      },
+      {
+        "name": "Egg Rolls",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 box",
+            "item": "egg rolls"
+          }
+        ]
+      },
+      {
+        "name": "Edamame",
+        "type": "side",
+        "ingredients": [
+          {
+            "amount": "1 bag",
+            "item": "edamame"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Loaded Steak Potatoes",
     "video": "https://www.tiktok.com/t/ZTHGk3kymNeK2-YiJ3v/",
     "link": "",
