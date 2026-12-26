@@ -880,14 +880,6 @@
     ]
   },
   {
-    "date": "2026-12-26",
-    "meal": "Dump-and-Go Taco Soup",
-    "sides_included": [
-      "Main Dish",
-      "Toppings"
-    ]
-  },
-  {
     "date": "2026-12-27",
     "meal": "Mississippi Pot Roast",
     "sides_included": [
@@ -897,21 +889,21 @@
     ]
   },
   {
-    "date": "2026-12-28",
-    "meal": "Tuscan Chicken (Creamy Garlic Parmesan Chicken with Spinach and Tomatoes)",
-    "sides_included": [
-      "Main Dish",
-      "Jasmine Rice",
-      "Brussels sprouts"
-    ]
-  },
-  {
     "date": "2026-12-29",
     "meal": "Spinach Alfredo Chicken, Potatoes & Pasta",
     "sides_included": [
       "Main Dish",
       "Pasta",
       "Garlic Bread",
+      "Side Salad"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "meal": "Creamy Sausage & Cabbage Soup",
+    "sides_included": [
+      "Main Dish",
+      "French Bread",
       "Side Salad"
     ]
   }
