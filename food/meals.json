@@ -1957,6 +1957,123 @@
     ]
   },
   {
+    "name": "Creamy Sausage & Cabbage Soup",
+    "video": "https://www.tiktok.com/t/ZT5o1atnE/",
+    "link": "",
+    "tags": [
+      "Soup",
+      "Sausage",
+      "Beef",
+      "One-pot"
+    ],
+    "components": [
+      {
+        "name": "Main Dish",
+        "type": "main",
+        "ingredients": [
+          {
+            "item": "olive oil",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "ground beef",
+            "amount": "1.5 lb"
+          },
+          {
+            "item": "ground Italian sausage",
+            "amount": "1.5 lb"
+          },
+          {
+            "item": "kosher salt",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "black pepper",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "garlic",
+            "amount": "4 cloves",
+            "note": "minced"
+          },
+          {
+            "item": "green bell pepper",
+            "amount": "1",
+            "note": "chopped"
+          },
+          {
+            "item": "red bell pepper",
+            "amount": "1",
+            "note": "chopped"
+          },
+          {
+            "item": "onions",
+            "amount": "1",
+            "note": "chopped"
+          },
+          {
+            "item": "garlic powder",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "onion powder",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "dried oregano",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "dried basil",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "paprika",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Tony Chachere's Creole seasoning",
+            "amount": "1 tsp",
+            "note": "to taste"
+          },
+          {
+            "item": "green cabbage",
+            "amount": "1 head",
+            "note": "chopped"
+          },
+          {
+            "item": "beef broth",
+            "amount": "2 boxes (32 oz)",
+            "note": "enough to cover"
+          },
+          {
+            "item": "heavy cream",
+            "amount": "1 cup"
+          },
+          {
+            "item": "spinach",
+            "amount": "1 bag",
+            "note": "chopped"
+          },
+          {
+            "item": "Parmesan cheese",
+            "amount": "1 cup"
+          }
+        ]
+      },
+      {
+        "name": "French Bread",
+        "type": "side",
+        "ingredients": [
+          {
+            "item": "French bread",
+            "amount": "1 loaf"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Crockpot Chicken spaghetti",
     "video": "https://www.tiktok.com/t/ZTNNQ9F5e/",
     "link": "",
